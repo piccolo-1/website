@@ -216,36 +216,92 @@
         "photo1": {
           "type": "photo",
           "settings": {
-            "fallback": "stuffed-stack.webp",
-            "alt": "Chocolate and pistachio stuffed cookies stacked"
+            "fallback": "life-g-cookies-group.webp",
+            "alt": "Cookies & Cream, Nutella-stuffed and pistachio cookies together"
           }
         },
         "photo2": {
           "type": "photo",
           "settings": {
-            "fallback": "salted-chunk.webp",
-            "alt": "Salted chocolate chunk cookie held up"
+            "fallback": "life-g-nutella-drizzle.webp",
+            "alt": "Close-up of a milk chocolate drizzle"
           }
         },
         "photo3": {
           "type": "photo",
           "settings": {
-            "fallback": "pistachio-stuffed.webp",
-            "alt": "Pistachio cream oozing from a stuffed cookie"
+            "fallback": "life-g-knife-cut.webp",
+            "alt": "Cutting through a salted pistachio cookie"
           }
         },
         "photo4": {
           "type": "photo",
           "settings": {
-            "fallback": "salted-chunk-stack.webp",
-            "alt": "A stack of salted chocolate chunk cookies"
+            "fallback": "life-g-pistachio-close.webp",
+            "alt": "Crushed pistachios on pistachio cream"
           }
         },
         "photo5": {
           "type": "photo",
           "settings": {
-            "fallback": "chocolate-stuffed.webp",
-            "alt": "Chocolate stuffed cookie with molten centre"
+            "fallback": "life-g-nutella-side.webp",
+            "alt": "Nutella-stuffed cookie from the side"
+          }
+        },
+        "photo6": {
+          "type": "photo",
+          "settings": {
+            "fallback": "life-g-almond-sugar.webp",
+            "alt": "Sliced almonds under icing sugar"
+          }
+        },
+        "photo7": {
+          "type": "photo",
+          "settings": {
+            "fallback": "life-g-hand-nutella.webp",
+            "alt": "A Nutella-stuffed cookie held up"
+          }
+        },
+        "photo8": {
+          "type": "photo",
+          "settings": {
+            "fallback": "life-g-cinnamon-close.webp",
+            "alt": "Cinnamon sugar crust, close up"
+          }
+        },
+        "photo9": {
+          "type": "photo",
+          "settings": {
+            "fallback": "life-g-blueberry-side.webp",
+            "alt": "Blueberry glazed cookie from the side"
+          }
+        },
+        "photo10": {
+          "type": "photo",
+          "settings": {
+            "fallback": "life-g-sea-salt.webp",
+            "alt": "Flaky sea salt on a brown-sugar cookie"
+          }
+        },
+        "photo11": {
+          "type": "photo",
+          "settings": {
+            "fallback": "life-g-oatmeal-side.webp",
+            "alt": "Oatmeal chocolate chunk cookie from the side"
+          }
+        },
+        "photo12": {
+          "type": "photo",
+          "settings": {
+            "fallback": "life-g-glazed-side.webp",
+            "alt": "White glazed cookie from the side"
+          }
+        },
+        "photo13": {
+          "type": "photo",
+          "settings": {
+            "fallback": "life-g-pistachio-stack.webp",
+            "alt": "A stack of salted pistachio cookies in hand"
           }
         }
       },
@@ -254,7 +310,15 @@
         "photo2",
         "photo3",
         "photo4",
-        "photo5"
+        "photo5",
+        "photo6",
+        "photo7",
+        "photo8",
+        "photo9",
+        "photo10",
+        "photo11",
+        "photo12",
+        "photo13"
       ]
     },
     "testimonials": {

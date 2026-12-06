@@ -802,3 +802,5 @@ html[lang^="fr"] .hero__title { font-size: clamp(2.8rem, 6.4vw, 6.2rem); }
 .cookie-card__price--request { font-family: var(--sans); font-size: .85rem; color: var(--caramel); font-weight: 600; }
 .cat-item__img img { width: 74%; height: auto; object-fit: contain; }
 .product__info > .btn { justify-self: start; }
+.shop__banner { margin: 0 0 clamp(32px, 5vw, 56px); border-radius: var(--radius); overflow: hidden; }
+.shop__banner img { width: 100%; aspect-ratio: 16 / 7; object-fit: cover; }

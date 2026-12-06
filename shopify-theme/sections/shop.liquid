@@ -23,6 +23,11 @@
     </ul>
   </div>
 
+  {%- if section.settings.show_banner -%}
+    <figure class="shop__banner reveal">
+      {%- render 'theme-image', image: section.settings.banner, fallback: 'life-tray-wide.webp', width: 1600, alt: '' -%}
+    </figure>
+  {%- endif -%}
   {%- if boxes.products.size > 0 -%}
     <div class="box-grid">
       {%- for product in boxes.products limit: 6 -%}
@@ -115,6 +120,8 @@
 {
   "name": "For home (shop)",
   "settings": [
+    { "type": "checkbox", "id": "show_banner", "label": "Show the wide photo", "default": true },
+    { "type": "image_picker", "id": "banner", "label": "Wide photo", "info": "Leave empty to use the tray photo included with the theme." },
     { "type": "checkbox", "id": "show_back", "label": "Show link back to the wholesale catalog", "default": true },
     { "type": "collection", "id": "boxes", "label": "Ready-made boxes collection", "info": "Defaults to the collection with the handle “boxes”. Tag a product badge-most-gifted to highlight it." },
     { "type": "header", "content": "Build your own box" },

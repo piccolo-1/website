@@ -339,6 +339,23 @@ const FR = {
   'Lemon Drop cookie': 'Biscuit « Bouchées au citron »',
   'By the dozen': 'À la douzaine',
 
+  'Cookies & Cream, Nutella-stuffed and pistachio cookies together': 'Biscuits et crème, fourré au Nutella et pistache réunis',
+  'Close-up of a milk chocolate drizzle': 'Gros plan sur un filet de chocolat au lait',
+  'Cutting through a salted pistachio cookie': 'Biscuit pistache et fleur de sel coupé au couteau',
+  'Crushed pistachios on pistachio cream': 'Pistaches concassées sur crème de pistache',
+  'Nutella-stuffed cookie from the side': 'Biscuit fourré au Nutella vu de côté',
+  'Sliced almonds under icing sugar': 'Amandes effilées sous le sucre glace',
+  'A Nutella-stuffed cookie held up': 'Un biscuit fourré au Nutella tenu à la main',
+  'Cinnamon sugar crust, close up': 'Croûte au sucre à la cannelle, en gros plan',
+  'Blueberry glazed cookie from the side': 'Biscuit aux bleuets glacé vu de côté',
+  'Flaky sea salt on a brown-sugar cookie': 'Fleur de sel sur un biscuit à la cassonade',
+  'Oatmeal chocolate chunk cookie from the side': 'Biscuit avoine et chocolat vu de côté',
+  'White glazed cookie from the side': 'Biscuit glacé blanc vu de côté',
+  'A stack of salted pistachio cookies in hand': 'Une pile de biscuits pistache et fleur de sel',
+  'A pistachio cookie held up': 'Un biscuit à la pistache tenu à la main',
+  'Three cookies stacked': 'Trois biscuits empilés',
+  'A tray of our cookies': 'Un plateau de nos biscuits',
+
   // Messages shown by script.js
   'Added ✓': 'Ajouté ✓',
   'Box full! Ready to add.': 'Boîte pleine! Prête à ajouter.',

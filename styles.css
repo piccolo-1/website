@@ -703,3 +703,5 @@ html[lang^="fr"] .hero__title { font-size: clamp(2.8rem, 6.4vw, 6.2rem); }
 }
 @media (max-width: 560px) { .toast { bottom: 110px; max-width: calc(100vw - 32px); white-space: normal; text-align: center; } }
 .nav__links a[aria-current="page"] { color: var(--caramel); }
+.shop__banner { margin: 0 0 clamp(32px, 5vw, 56px); border-radius: var(--radius); overflow: hidden; }
+.shop__banner img { width: 100%; aspect-ratio: 16 / 7; object-fit: cover; }
