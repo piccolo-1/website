@@ -29,7 +29,7 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
 .head .mark--word { width: .9in; color: var(--burgundy); }
 .note { font-size: 9pt; color: var(--muted); margin: -6pt 0 12pt; }
 .grid { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(4, minmax(0, 1fr)); gap: 9pt; flex: 1; min-height: 0; margin-bottom: .15in; }
-.item { background: #fff; border-radius: 12pt; display: grid; grid-template-columns: 1.3in 1fr; overflow: hidden; }
+.item { background: #fff; border-radius: 12pt; display: grid; grid-template-columns: 1.2in 1fr; overflow: hidden; }
 .item__img { background: var(--tint); display: grid; place-items: center; }
 .item__img img { width: 92%; }
 .item__body { padding: 7pt 11pt; display: flex; flex-direction: column; gap: 2pt; min-width: 0; }
@@ -37,9 +37,9 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
 .item h3 { font-size: 13pt; line-height: 1.1; }
 .alt { font-size: 7.5pt; color: var(--muted); font-style: italic; margin-top: -2pt; }
 .desc { font-size: 7.4pt; line-height: 1.35; color: #5f3036; margin: 0; }
-.specs { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; column-gap: 9pt; margin: 2pt 0 0; padding-top: 5pt; border-top: 1px solid var(--line); }
-.specs dt { font-size: 5.8pt; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
-.specs dd { margin: 0; font-size: 8pt; font-weight: 600; white-space: nowrap; }
+.specs { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; column-gap: 6pt; margin: 2pt 0 0; padding-top: 5pt; border-top: 1px solid var(--line); }
+.specs dt { white-space: nowrap; font-size: 5.6pt; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.specs dd { margin: 0; font-size: 7.6pt; font-weight: 600; white-space: nowrap; }
 .chips { display: flex; flex-wrap: wrap; gap: 3pt; margin-top: auto; }
 .chips span { font-size: 6.5pt; font-weight: 600; padding: 2pt 6pt; border-radius: 99pt; background: var(--cream-2); color: #5f3036; }
 .chips .nuts { background: transparent; color: var(--rose); padding-left: 0; }
@@ -80,7 +80,7 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
         <h3>Salted Chocolate Chunk</h3>
         <p class="alt">Chocolat &amp; fleur de sel</p>
         <p class="desc">Thin and wide with crisp, caramelised edges, pools of dark chocolate and flaky sea salt.</p>
-        <dl class="specs"><div><dt>Net wt</dt><dd>110 g</dd></div><div><dt>Case</dt><dd>12 units</dd></div><div><dt>Shelf life</dt><dd>21 days</dd></div></dl>
+        <dl class="specs"><div><dt>Net wt</dt><dd>4.5 oz (128 g)</dd></div><div><dt>Case</dt><dd>12 units</dd></div><div><dt>Shelf life</dt><dd>21 days</dd></div></dl>
         <div class="chips"><span>Baked, wrapped</span><span>Frozen dough</span></div>
       </div>
     </article>
@@ -91,7 +91,7 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
         <h3>Nutella</h3>
         <p class="alt">Nutella</p>
         <p class="desc">Thick and soft, with a molten Nutella centre and a milk chocolate drizzle.</p>
-        <dl class="specs"><div><dt>Net wt</dt><dd>110 g</dd></div><div><dt>Case</dt><dd>12 units</dd></div><div><dt>Shelf life</dt><dd>21 days</dd></div></dl>
+        <dl class="specs"><div><dt>Net wt</dt><dd>4.5 oz (128 g)</dd></div><div><dt>Case</dt><dd>12 units</dd></div><div><dt>Shelf life</dt><dd>21 days</dd></div></dl>
         <div class="chips"><span>Baked, wrapped</span><span>Frozen dough</span><span class="nuts">⚠ Contains tree nuts</span></div>
       </div>
     </article>
@@ -102,7 +102,7 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
         <h3>Pistachio</h3>
         <p class="alt">Pistache</p>
         <p class="desc">Filled with pistachio cream and finished with crushed pistachios.</p>
-        <dl class="specs"><div><dt>Net wt</dt><dd>110 g</dd></div><div><dt>Case</dt><dd>12 units</dd></div><div><dt>Shelf life</dt><dd>21 days</dd></div></dl>
+        <dl class="specs"><div><dt>Net wt</dt><dd>4.5 oz (128 g)</dd></div><div><dt>Case</dt><dd>12 units</dd></div><div><dt>Shelf life</dt><dd>21 days</dd></div></dl>
         <div class="chips"><span>Baked, wrapped</span><span>Frozen dough</span><span class="nuts">⚠ Contains tree nuts</span></div>
       </div>
     </article>
@@ -113,7 +113,7 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
         <h3>Oatmeal Chocolate Chunk</h3>
         <p class="alt">Avoine et chocolat</p>
         <p class="desc">Chewy oats, brown sugar and dark chocolate chunks.</p>
-        <dl class="specs"><div><dt>Net wt</dt><dd>110 g</dd></div><div><dt>Case</dt><dd>12 units</dd></div><div><dt>Shelf life</dt><dd>21 days</dd></div></dl>
+        <dl class="specs"><div><dt>Net wt</dt><dd>4.5 oz (128 g)</dd></div><div><dt>Case</dt><dd>12 units</dd></div><div><dt>Shelf life</dt><dd>21 days</dd></div></dl>
         <div class="chips"><span>Baked, wrapped</span><span>Frozen dough</span></div>
       </div>
     </article>
@@ -124,7 +124,7 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
         <h3>Cookies &amp; Cream</h3>
         <p class="alt">Biscuits et crème</p>
         <p class="desc">Vanilla dough loaded with chocolate cookie pieces, a white chocolate drizzle and a mini chocolate sandwich cookie on top.</p>
-        <dl class="specs"><div><dt>Net wt</dt><dd>110 g</dd></div><div><dt>Case</dt><dd>12 units</dd></div><div><dt>Shelf life</dt><dd>21 days</dd></div></dl>
+        <dl class="specs"><div><dt>Net wt</dt><dd>4.5 oz (128 g)</dd></div><div><dt>Case</dt><dd>12 units</dd></div><div><dt>Shelf life</dt><dd>21 days</dd></div></dl>
         <div class="chips"><span>Baked, wrapped</span><span>Frozen dough</span></div>
       </div>
     </article>
@@ -135,18 +135,7 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
         <h3>Apple Snickerdoodle</h3>
         <p class="alt">Snickerdoodle aux pommes</p>
         <p class="desc">Soft and thick with tender apple pieces, rolled in cinnamon sugar before baking.</p>
-        <dl class="specs"><div><dt>Net wt</dt><dd>110 g</dd></div><div><dt>Case</dt><dd>12 units</dd></div><div><dt>Shelf life</dt><dd>21 days</dd></div></dl>
-        <div class="chips"><span>Baked, wrapped</span><span>Frozen dough</span></div>
-      </div>
-    </article>
-    <article class="item">
-      <div class="item__img" style="--tint:#f6f0cf"><img src="img/lemon-drop.jpg" alt=""></div>
-      <div class="item__body">
-        <p class="meta">Item LDN-LDR-1 · Glazed &amp; drizzled</p>
-        <h3>Lemon Drop</h3>
-        <p class="alt">Bouchée au citron</p>
-        <p class="desc">Soft, pillowy lemon cookie finished with a smooth lemon glaze.</p>
-        <dl class="specs"><div><dt>Net wt</dt><dd>110 g</dd></div><div><dt>Case</dt><dd>12 units</dd></div><div><dt>Shelf life</dt><dd>21 days</dd></div></dl>
+        <dl class="specs"><div><dt>Net wt</dt><dd>4.5 oz (128 g)</dd></div><div><dt>Case</dt><dd>12 units</dd></div><div><dt>Shelf life</dt><dd>21 days</dd></div></dl>
         <div class="chips"><span>Baked, wrapped</span><span>Frozen dough</span></div>
       </div>
     </article>
@@ -157,25 +146,7 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
         <h3>Lemon Blueberry</h3>
         <p class="alt">Citron et bleuets</p>
         <p class="desc">Bright lemon dough packed with blueberries and finished with a lemon glaze drizzle.</p>
-        <dl class="specs"><div><dt>Net wt</dt><dd>110 g</dd></div><div><dt>Case</dt><dd>12 units</dd></div><div><dt>Shelf life</dt><dd>21 days</dd></div></dl>
-        <div class="chips"><span>Baked, wrapped</span><span>Frozen dough</span></div>
-      </div>
-    </article>
-  </div>
-  <span class="pageno">Page 2</span>
-</section>
-<section class="page">
-  <div class="head"><h2>The range</h2><span class="mark mark--word"></span></div>
-  
-  <div class="grid">
-    <article class="item">
-      <div class="item__img" style="--tint:#f4efd9"><img src="img/lemon-ricotta.jpg" alt=""></div>
-      <div class="item__body">
-        <p class="meta">Item LDN-LRC-1 · Glazed &amp; drizzled</p>
-        <h3>Lemon Ricotta</h3>
-        <p class="alt">Ricotta et citron</p>
-        <p class="desc">Soft, cake-like ricotta cookie with lemon zest and a lemon glaze.</p>
-        <dl class="specs"><div><dt>Net wt</dt><dd>110 g</dd></div><div><dt>Case</dt><dd>12 units</dd></div><div><dt>Shelf life</dt><dd>21 days</dd></div></dl>
+        <dl class="specs"><div><dt>Net wt</dt><dd>4.5 oz (128 g)</dd></div><div><dt>Case</dt><dd>12 units</dd></div><div><dt>Shelf life</dt><dd>21 days</dd></div></dl>
         <div class="chips"><span>Baked, wrapped</span><span>Frozen dough</span></div>
       </div>
     </article>
@@ -186,8 +157,37 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
         <h3>Salted Pistachio</h3>
         <p class="alt">Pistache et fleur de sel</p>
         <p class="desc">Thin and chewy brown-sugar cookie with pistachio pieces and flaky sea salt.</p>
-        <dl class="specs"><div><dt>Net wt</dt><dd>110 g</dd></div><div><dt>Case</dt><dd>12 units</dd></div><div><dt>Shelf life</dt><dd>21 days</dd></div></dl>
+        <dl class="specs"><div><dt>Net wt</dt><dd>4.5 oz (128 g)</dd></div><div><dt>Case</dt><dd>12 units</dd></div><div><dt>Shelf life</dt><dd>21 days</dd></div></dl>
         <div class="chips"><span>Baked, wrapped</span><span>Frozen dough</span><span class="nuts">⚠ Contains tree nuts</span></div>
+      </div>
+    </article>
+  </div>
+  <span class="pageno">Page 2</span>
+</section>
+<section class="page">
+  <div class="head"><h2>The range</h2><span class="mark mark--word"></span></div>
+  
+  <div class="grid">
+    <article class="item">
+      <div class="item__img" style="--tint:#f6f0cf"><img src="img/lemon-drop.jpg" alt=""></div>
+      <div class="item__body">
+        <p class="meta">Item LDN-LDR-12 · By the dozen</p>
+        <h3>Lemon Drop</h3>
+        <p class="alt">Bouchées au citron</p>
+        <p class="desc">Small, soft lemon cookies finished with a smooth lemon glaze.</p>
+        <dl class="specs"><div><dt>Net wt</dt><dd>0.5 oz (14 g)</dd></div><div><dt>Sold by</dt><dd>The dozen</dd></div><div><dt>Shelf life</dt><dd>21 days</dd></div></dl>
+        <div class="chips"><span>Box of 12</span></div>
+      </div>
+    </article>
+    <article class="item">
+      <div class="item__img" style="--tint:#f4efd9"><img src="img/lemon-ricotta.jpg" alt=""></div>
+      <div class="item__body">
+        <p class="meta">Item LDN-LRC-12 · By the dozen</p>
+        <h3>Lemon Ricotta</h3>
+        <p class="alt">Ricotta et citron</p>
+        <p class="desc">Small, cake-like ricotta cookies with lemon zest and a lemon glaze.</p>
+        <dl class="specs"><div><dt>Net wt</dt><dd>0.5 oz (14 g)</dd></div><div><dt>Sold by</dt><dd>The dozen</dd></div><div><dt>Shelf life</dt><dd>21 days</dd></div></dl>
+        <div class="chips"><span>Box of 12</span></div>
       </div>
     </article>
     <article class="item">
@@ -197,7 +197,7 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
         <h3>Almond Amaretti</h3>
         <p class="alt">Amaretti aux amandes</p>
         <p class="desc">Chewy almond cookie rolled in icing sugar and topped with a whole almond.</p>
-        <dl class="specs"><div><dt>Size</dt><dd>Small</dd></div><div><dt>Sold by</dt><dd>The dozen</dd></div><div><dt>Shelf life</dt><dd>21 days</dd></div></dl>
+        <dl class="specs"><div><dt>Net wt</dt><dd>0.5 oz (14 g)</dd></div><div><dt>Sold by</dt><dd>The dozen</dd></div><div><dt>Shelf life</dt><dd>21 days</dd></div></dl>
         <div class="chips"><span>Box of 12</span><span class="nuts">⚠ Contains tree nuts</span></div>
       </div>
     </article>
@@ -206,7 +206,7 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
 </section>
 <section class="page order">
   <div class="head"><h2>Formats &amp; ordering</h2><span class="mark mark--word"></span></div>
-  <div class="formats"><div class="box"><h3>Baked &amp; individually wrapped</h3><p>110 g · 12 per case · 21 days at room temperature. Bilingual EN/FR labels.</p></div><div class="box"><h3>Frozen dough</h3><p>Pre-portioned dough balls. Bake from frozen in 12 minutes. Keeps 6 months frozen.</p></div><div class="box"><h3>Shelf-ready display tray</h3><p>12 wrapped singles in a tray that goes straight from case to counter.</p></div><div class="box"><h3>Assorted 4-pack gift box</h3><p>440 g · 6 per case.</p></div><div class="box"><h3>Cafés &amp; food service</h3><p>Cases of 24, 48 or 96+ cookies, any mix of flavours, weekly standing orders.</p></div><div class="box"><h3>Corporate &amp; events</h3><p>Branded gift boxes, logo cookies and white label for larger accounts.</p></div></div>
+  <div class="formats"><div class="box"><h3>Baked &amp; individually wrapped</h3><p>4.5 oz (128 g) · 12 per case · 21 days at room temperature. Bilingual EN/FR labels.</p></div><div class="box"><h3>Frozen dough</h3><p>Pre-portioned dough balls. Bake from frozen in 12 minutes. Keeps 6 months frozen.</p></div><div class="box"><h3>Shelf-ready display tray</h3><p>12 wrapped singles in a tray that goes straight from case to counter.</p></div><div class="box"><h3>Assorted 4-pack gift box</h3><p>18 oz (510 g) · 6 per case.</p></div><div class="box"><h3>Cafés &amp; food service</h3><p>Cases of 24, 48 or 96+ cookies, any mix of flavours, weekly standing orders.</p></div><div class="box"><h3>Corporate &amp; events</h3><p>Branded gift boxes, logo cookies and white label for larger accounts.</p></div></div>
   <div class="pricing">
     <div><h3><em>Pricing on request</em></h3><p>Tell us your business type, locations and volumes, and we’ll send case pricing and a free sample box within one working day.</p></div>
     <dl><dt>Contact</dt><dd>hello@lesdelicesnadia.com</dd><dd>+1 (514) 000-0000</dd><dd>lesdelicesnadia.com</dd></dl>

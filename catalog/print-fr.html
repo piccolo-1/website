@@ -29,7 +29,7 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
 .head .mark--word { width: .9in; color: var(--burgundy); }
 .note { font-size: 9pt; color: var(--muted); margin: -6pt 0 12pt; }
 .grid { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(4, minmax(0, 1fr)); gap: 9pt; flex: 1; min-height: 0; margin-bottom: .15in; }
-.item { background: #fff; border-radius: 12pt; display: grid; grid-template-columns: 1.3in 1fr; overflow: hidden; }
+.item { background: #fff; border-radius: 12pt; display: grid; grid-template-columns: 1.2in 1fr; overflow: hidden; }
 .item__img { background: var(--tint); display: grid; place-items: center; }
 .item__img img { width: 92%; }
 .item__body { padding: 7pt 11pt; display: flex; flex-direction: column; gap: 2pt; min-width: 0; }
@@ -37,9 +37,9 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
 .item h3 { font-size: 13pt; line-height: 1.1; }
 .alt { font-size: 7.5pt; color: var(--muted); font-style: italic; margin-top: -2pt; }
 .desc { font-size: 7.4pt; line-height: 1.35; color: #5f3036; margin: 0; }
-.specs { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; column-gap: 9pt; margin: 2pt 0 0; padding-top: 5pt; border-top: 1px solid var(--line); }
-.specs dt { font-size: 5.8pt; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
-.specs dd { margin: 0; font-size: 8pt; font-weight: 600; white-space: nowrap; }
+.specs { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; column-gap: 6pt; margin: 2pt 0 0; padding-top: 5pt; border-top: 1px solid var(--line); }
+.specs dt { white-space: nowrap; font-size: 5.6pt; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.specs dd { margin: 0; font-size: 7.6pt; font-weight: 600; white-space: nowrap; }
 .chips { display: flex; flex-wrap: wrap; gap: 3pt; margin-top: auto; }
 .chips span { font-size: 6.5pt; font-weight: 600; padding: 2pt 6pt; border-radius: 99pt; background: var(--cream-2); color: #5f3036; }
 .chips .nuts { background: transparent; color: var(--rose); padding-left: 0; }
@@ -80,7 +80,7 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
         <h3>Chocolat &amp; fleur de sel</h3>
         <p class="alt">Salted Chocolate Chunk</p>
         <p class="desc">Mince et large, aux bords croustillants et caramélisés, avec des flaques de chocolat noir et de la fleur de sel.</p>
-        <dl class="specs"><div><dt>Poids net</dt><dd>110 g</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
+        <dl class="specs"><div><dt>Poids net</dt><dd>4,5 oz (128 g)</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
         <div class="chips"><span>Cuit, emballé</span><span>Pâte congelée</span></div>
       </div>
     </article>
@@ -91,7 +91,7 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
         <h3>Nutella</h3>
         <p class="alt">Nutella</p>
         <p class="desc">Épais et moelleux, au cœur fondant de Nutella, avec un filet de chocolat au lait.</p>
-        <dl class="specs"><div><dt>Poids net</dt><dd>110 g</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
+        <dl class="specs"><div><dt>Poids net</dt><dd>4,5 oz (128 g)</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
         <div class="chips"><span>Cuit, emballé</span><span>Pâte congelée</span><span class="nuts">⚠ Contient des noix</span></div>
       </div>
     </article>
@@ -102,7 +102,7 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
         <h3>Pistache</h3>
         <p class="alt">Pistachio</p>
         <p class="desc">Garni de crème de pistache et parsemé de pistaches concassées.</p>
-        <dl class="specs"><div><dt>Poids net</dt><dd>110 g</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
+        <dl class="specs"><div><dt>Poids net</dt><dd>4,5 oz (128 g)</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
         <div class="chips"><span>Cuit, emballé</span><span>Pâte congelée</span><span class="nuts">⚠ Contient des noix</span></div>
       </div>
     </article>
@@ -113,7 +113,7 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
         <h3>Avoine et chocolat</h3>
         <p class="alt">Oatmeal Chocolate Chunk</p>
         <p class="desc">Flocons d’avoine moelleux, cassonade et gros morceaux de chocolat noir.</p>
-        <dl class="specs"><div><dt>Poids net</dt><dd>110 g</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
+        <dl class="specs"><div><dt>Poids net</dt><dd>4,5 oz (128 g)</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
         <div class="chips"><span>Cuit, emballé</span><span>Pâte congelée</span></div>
       </div>
     </article>
@@ -124,7 +124,7 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
         <h3>Biscuits et crème</h3>
         <p class="alt">Cookies &amp; Cream</p>
         <p class="desc">Pâte à la vanille garnie de morceaux de biscuits au chocolat, d’un filet de chocolat blanc et d’un mini biscuit sandwich au chocolat.</p>
-        <dl class="specs"><div><dt>Poids net</dt><dd>110 g</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
+        <dl class="specs"><div><dt>Poids net</dt><dd>4,5 oz (128 g)</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
         <div class="chips"><span>Cuit, emballé</span><span>Pâte congelée</span></div>
       </div>
     </article>
@@ -135,18 +135,7 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
         <h3>Snickerdoodle aux pommes</h3>
         <p class="alt">Apple Snickerdoodle</p>
         <p class="desc">Épais et moelleux, avec des morceaux de pomme, roulé dans le sucre à la cannelle avant la cuisson.</p>
-        <dl class="specs"><div><dt>Poids net</dt><dd>110 g</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
-        <div class="chips"><span>Cuit, emballé</span><span>Pâte congelée</span></div>
-      </div>
-    </article>
-    <article class="item">
-      <div class="item__img" style="--tint:#f6f0cf"><img src="img/lemon-drop.jpg" alt=""></div>
-      <div class="item__body">
-        <p class="meta">Article LDN-LDR-1 · Glacés et nappés</p>
-        <h3>Bouchée au citron</h3>
-        <p class="alt">Lemon Drop</p>
-        <p class="desc">Biscuit tendre et moelleux au citron, recouvert d’un glaçage lisse au citron.</p>
-        <dl class="specs"><div><dt>Poids net</dt><dd>110 g</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
+        <dl class="specs"><div><dt>Poids net</dt><dd>4,5 oz (128 g)</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
         <div class="chips"><span>Cuit, emballé</span><span>Pâte congelée</span></div>
       </div>
     </article>
@@ -157,25 +146,7 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
         <h3>Citron et bleuets</h3>
         <p class="alt">Lemon Blueberry</p>
         <p class="desc">Pâte au citron remplie de bleuets, avec un filet de glaçage au citron.</p>
-        <dl class="specs"><div><dt>Poids net</dt><dd>110 g</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
-        <div class="chips"><span>Cuit, emballé</span><span>Pâte congelée</span></div>
-      </div>
-    </article>
-  </div>
-  <span class="pageno">Page 2</span>
-</section>
-<section class="page">
-  <div class="head"><h2>La gamme</h2><span class="mark mark--word"></span></div>
-  
-  <div class="grid">
-    <article class="item">
-      <div class="item__img" style="--tint:#f4efd9"><img src="img/lemon-ricotta.jpg" alt=""></div>
-      <div class="item__body">
-        <p class="meta">Article LDN-LRC-1 · Glacés et nappés</p>
-        <h3>Ricotta et citron</h3>
-        <p class="alt">Lemon Ricotta</p>
-        <p class="desc">Biscuit moelleux à la ricotta, au zeste de citron et au glaçage au citron.</p>
-        <dl class="specs"><div><dt>Poids net</dt><dd>110 g</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
+        <dl class="specs"><div><dt>Poids net</dt><dd>4,5 oz (128 g)</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
         <div class="chips"><span>Cuit, emballé</span><span>Pâte congelée</span></div>
       </div>
     </article>
@@ -186,8 +157,37 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
         <h3>Pistache et fleur de sel</h3>
         <p class="alt">Salted Pistachio</p>
         <p class="desc">Biscuit mince et moelleux à la cassonade, avec des éclats de pistache et de la fleur de sel.</p>
-        <dl class="specs"><div><dt>Poids net</dt><dd>110 g</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
+        <dl class="specs"><div><dt>Poids net</dt><dd>4,5 oz (128 g)</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
         <div class="chips"><span>Cuit, emballé</span><span>Pâte congelée</span><span class="nuts">⚠ Contient des noix</span></div>
+      </div>
+    </article>
+  </div>
+  <span class="pageno">Page 2</span>
+</section>
+<section class="page">
+  <div class="head"><h2>La gamme</h2><span class="mark mark--word"></span></div>
+  
+  <div class="grid">
+    <article class="item">
+      <div class="item__img" style="--tint:#f6f0cf"><img src="img/lemon-drop.jpg" alt=""></div>
+      <div class="item__body">
+        <p class="meta">Article LDN-LDR-12 · À la douzaine</p>
+        <h3>Bouchées au citron</h3>
+        <p class="alt">Lemon Drop</p>
+        <p class="desc">Petits biscuits tendres au citron, recouverts d’un glaçage lisse au citron.</p>
+        <dl class="specs"><div><dt>Poids net</dt><dd>0,5 oz (14 g)</dd></div><div><dt>Vendu à la</dt><dd>Douzaine</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
+        <div class="chips"><span>Boîte de 12</span></div>
+      </div>
+    </article>
+    <article class="item">
+      <div class="item__img" style="--tint:#f4efd9"><img src="img/lemon-ricotta.jpg" alt=""></div>
+      <div class="item__body">
+        <p class="meta">Article LDN-LRC-12 · À la douzaine</p>
+        <h3>Ricotta et citron</h3>
+        <p class="alt">Lemon Ricotta</p>
+        <p class="desc">Petits biscuits moelleux à la ricotta, au zeste de citron et au glaçage au citron.</p>
+        <dl class="specs"><div><dt>Poids net</dt><dd>0,5 oz (14 g)</dd></div><div><dt>Vendu à la</dt><dd>Douzaine</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
+        <div class="chips"><span>Boîte de 12</span></div>
       </div>
     </article>
     <article class="item">
@@ -197,7 +197,7 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
         <h3>Amaretti aux amandes</h3>
         <p class="alt">Almond Amaretti</p>
         <p class="desc">Biscuit moelleux aux amandes roulé dans le sucre glace et garni d’une amande entière.</p>
-        <dl class="specs"><div><dt>Format</dt><dd>Petit</dd></div><div><dt>Vendu</dt><dd>À la douzaine</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
+        <dl class="specs"><div><dt>Poids net</dt><dd>0,5 oz (14 g)</dd></div><div><dt>Vendu à la</dt><dd>Douzaine</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
         <div class="chips"><span>Boîte de 12</span><span class="nuts">⚠ Contient des noix</span></div>
       </div>
     </article>
@@ -206,7 +206,7 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
 </section>
 <section class="page order">
   <div class="head"><h2>Formats et commandes</h2><span class="mark mark--word"></span></div>
-  <div class="formats"><div class="box"><h3>Cuits et emballés individuellement</h3><p>110 g · 12 par caisse · 21 jours à température ambiante. Étiquettes bilingues FR/EN.</p></div><div class="box"><h3>Pâte congelée</h3><p>Boules de pâte portionnées. Cuisson directement du congélateur en 12 minutes. Se conserve 6 mois congelée.</p></div><div class="box"><h3>Présentoir prêt pour la tablette</h3><p>12 biscuits emballés dans un présentoir qui passe directement de la caisse au comptoir.</p></div><div class="box"><h3>Boîte-cadeau assortie de 4</h3><p>440 g · 6 par caisse.</p></div><div class="box"><h3>Cafés et restauration</h3><p>Caisses de 24, 48 ou 96+ biscuits, toutes les saveurs au choix, commandes hebdomadaires récurrentes.</p></div><div class="box"><h3>Entreprises et événements</h3><p>Boîtes-cadeaux personnalisées, biscuits à votre logo et marque blanche pour les grands comptes.</p></div></div>
+  <div class="formats"><div class="box"><h3>Cuits et emballés individuellement</h3><p>4,5 oz (128 g) · 12 par caisse · 21 jours à température ambiante. Étiquettes bilingues FR/EN.</p></div><div class="box"><h3>Pâte congelée</h3><p>Boules de pâte portionnées. Cuisson directement du congélateur en 12 minutes. Se conserve 6 mois congelée.</p></div><div class="box"><h3>Présentoir prêt pour la tablette</h3><p>12 biscuits emballés dans un présentoir qui passe directement de la caisse au comptoir.</p></div><div class="box"><h3>Boîte-cadeau assortie de 4</h3><p>18 oz (510 g) · 6 par caisse.</p></div><div class="box"><h3>Cafés et restauration</h3><p>Caisses de 24, 48 ou 96+ biscuits, toutes les saveurs au choix, commandes hebdomadaires récurrentes.</p></div><div class="box"><h3>Entreprises et événements</h3><p>Boîtes-cadeaux personnalisées, biscuits à votre logo et marque blanche pour les grands comptes.</p></div></div>
   <div class="pricing">
     <div><h3><em>Prix sur demande</em></h3><p>Indiquez-nous votre type d’entreprise, vos emplacements et vos volumes : nous vous enverrons nos prix à la caisse et une boîte d’échantillons gratuite en un jour ouvrable.</p></div>
     <dl><dt>Contact</dt><dd>hello@lesdelicesnadia.com</dd><dd>+1 (514) 000-0000</dd><dd>lesdelicesnadia.com</dd></dl>

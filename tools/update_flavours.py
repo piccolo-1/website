@@ -5,7 +5,7 @@ Photos are expected as assets/cut-<handle>-sm.webp (site) and shopify-theme/asse
 """
 import csv, json, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from flavours import FLAVOURS, NUTS, CATEGORIES, CATEGORY, SKU, SMALL, PRICE
+from flavours import FLAVOURS, NUTS, CATEGORIES, CATEGORY, SKU, SMALL, PRICE, WEIGHT, WEIGHT_SMALL, WEIGHT_4PACK, GRAMS, GRAMS_DOZEN
 
 esc = lambda t: t.replace('&', '&amp;')
 NOTES_EN_OLD = ['Contains wheat, milk and egg; Pistachio Stuffed contains tree nuts.',
@@ -44,12 +44,12 @@ for h, en, fr, de, dfr, badge, band, tint in FLAVOURS:
     tag = f'\n          <span class="cat-item__tag">{badge}</span>' if badge else ''
     nuts = '\n            <p class="cat-item__allergen">Contains tree nuts</p>' if h in NUTS else ''
     if h in SMALL:
-        specs = ('\n              <div><dt>Size</dt><dd>Small</dd></div>'
+        specs = ('\n              <div><dt>Net wt</dt><dd>' + WEIGHT_SMALL['en'] + '</dd></div>'
                  '\n              <div><dt>Sold by</dt><dd>The dozen</dd></div>'
                  '\n              <div><dt>Shelf life</dt><dd>21 days</dd></div>')
         formats = '<li>Box of 12</li>'
     else:
-        specs = ('\n              <div><dt>Net wt</dt><dd>110 g</dd></div>'
+        specs = ('\n              <div><dt>Net wt</dt><dd>' + WEIGHT['en'] + '</dd></div>'
                  '\n              <div><dt>Case</dt><dd>12 units</dd></div>'
                  '\n              <div><dt>Shelf life</dt><dd>21 days</dd></div>')
         formats = '<li>Baked, wrapped</li><li>Frozen dough</li>'
@@ -76,14 +76,14 @@ for h, en, fr, de, dfr, badge, band, tint in REGULAR:
                 <span class="logo-mark logo-mark--word pack__logo"></span>
                 <div class="pack__window"><img src="assets/cut-{h}-sm.webp" alt="" width="400" height="400" loading="lazy"></div>
                 <div class="pack__band" data-no-i18n><strong>{esc(en)}</strong><span>{esc(fr)}</span></div>
-                <span class="pack__wt">1 cookie · 110 g</span>
+                <span class="pack__wt">1 cookie · {WEIGHT["en"]}</span>
               </div>
               <figcaption>{esc(en)}</figcaption>
             </figure>'''
 s = sub1(r'(<div class="packs">).*?(\n          </div>\n\n          <div class="retail-grid">)', packs, s)
-rows = ''.join(f'\n                    <tr><td>{esc(en)}</td><td>Single, wrapped</td><td>110 g</td><td>12</td><td>21 days</td><td>Ambient</td></tr>'
+rows = ''.join(f'\n                    <tr><td>{esc(en)}</td><td>Single, wrapped</td><td>{WEIGHT["en"]}</td><td>12</td><td>21 days</td><td>Ambient</td></tr>'
                for _, en, *_ in REGULAR)
-rows += ''.join(f'\n                    <tr><td>{esc(en)}</td><td>Box of 12, small</td><td>—</td><td>—</td><td>21 days</td><td>Ambient</td></tr>'
+rows += ''.join(f'\n                    <tr><td>{esc(en)}</td><td>Box of 12, small</td><td>{WEIGHT_SMALL["en"]} each</td><td>—</td><td>21 days</td><td>Ambient</td></tr>'
                 for h, en, *_ in FLAVOURS if h in SMALL)
 s = sub1(r'(<tbody>)(?:\s*<tr><td>(?!Assorted).*?</tr>)+()', rows, s)
 s = fix_notes(s)
@@ -131,9 +131,9 @@ open(p, 'w', encoding='utf-8').write(s)
 p = T + 'templates/index.json'; d = json.load(open(p, encoding='utf-8'))
 w = d['sections']['wholesale']
 extra = [w['blocks'][k] for k in w['block_order'] if w['blocks'][k]['settings']['product'] in ('Assorted 4-pack', 'Display tray')]
-blocks = [{"type": "spec", "settings": {"product": en, "format": "Single, wrapped", "weight": "110 g", "units": "12",
+blocks = [{"type": "spec", "settings": {"product": en, "format": "Single, wrapped", "weight": WEIGHT['en'], "units": "12",
                                         "shelf": "21 days", "storage": "Ambient"}} for _, en, *_ in REGULAR]
-blocks += [{"type": "spec", "settings": {"product": en, "format": "Box of 12, small", "weight": "—", "units": "—",
+blocks += [{"type": "spec", "settings": {"product": en, "format": "Box of 12, small", "weight": WEIGHT_SMALL['en'] + " each", "units": "—",
                                          "shelf": "21 days", "storage": "Ambient"}} for h, en, *_ in FLAVOURS if h in SMALL]
 blocks += extra
 w['blocks'] = {f'spec{i}': b for i, b in enumerate(blocks, 1)}
@@ -157,7 +157,7 @@ for h, en, fr, de, dfr, badge, *_ in FLAVOURS:
     r['Tags'] = ''
     amount, unit = PRICE[h]
     r['Variant Price'] = f'{amount:.2f}'
-    r['Variant Grams'] = '400' if unit == 'dozen' else '110'
+    r['Variant Grams'] = str(GRAMS_DOZEN if unit == 'dozen' else GRAMS)
     r['Tags'] = f'flavour, cat-{CATEGORY[h]}' + (', size-small' if h in SMALL else '') + (', contains-nuts' if h in NUTS else '') + {'Best seller': ', badge-best-seller', 'Fan favourite': ', badge-fan-favourite', 'New': ', badge-new'}.get(badge, '')
     r['Body (HTML)'] = f'<p>{de}</p>' + (' <p>Sold by the dozen.</p>' if unit == 'dozen' else '') + (' <p>Contains tree nuts.</p>' if h in NUTS else '')
     flavour_rows.append(r)

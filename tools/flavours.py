@@ -28,17 +28,17 @@ FLAVOURS = [
 ]
 
 FLAVOURS += [
-    ('lemon-drop', 'Lemon Drop', 'Bouchée au citron',
-     'Soft, pillowy lemon cookie finished with a smooth lemon glaze.',
-     'Biscuit tendre et moelleux au citron, recouvert d’un glaçage lisse au citron.',
+    ('lemon-drop', 'Lemon Drop', 'Bouchées au citron',
+     'Small, soft lemon cookies finished with a smooth lemon glaze.',
+     'Petits biscuits tendres au citron, recouverts d’un glaçage lisse au citron.',
      '', '#c2a21e', '#f6f0cf'),
     ('lemon-blueberry', 'Lemon Blueberry', 'Citron et bleuets',
      'Bright lemon dough packed with blueberries and finished with a lemon glaze drizzle.',
      'Pâte au citron remplie de bleuets, avec un filet de glaçage au citron.',
      '', '#4a4f8a', '#e3e4ef'),
     ('lemon-ricotta', 'Lemon Ricotta', 'Ricotta et citron',
-     'Soft, cake-like ricotta cookie with lemon zest and a lemon glaze.',
-     'Biscuit moelleux à la ricotta, au zeste de citron et au glaçage au citron.',
+     'Small, cake-like ricotta cookies with lemon zest and a lemon glaze.',
+     'Petits biscuits moelleux à la ricotta, au zeste de citron et au glaçage au citron.',
      '', '#b59a2c', '#f4efd9'),
     ('almond-amaretti', 'Almond Amaretti', 'Amaretti aux amandes',
      'Chewy almond cookie rolled in icing sugar and topped with a whole almond.',
@@ -74,10 +74,10 @@ SKU = {
 }
 
 # Small cookies, sold by the dozen
-SMALL = {'almond-amaretti'}
+SMALL = {'almond-amaretti', 'lemon-drop', 'lemon-ricotta'}
 CATEGORIES.append(('small', 'By the dozen', 'À la douzaine'))
-CATEGORY.update({'almond-amaretti': 'small'})
-SKU.update({'almond-amaretti': 'LDN-AMA-12'})
+CATEGORY.update({h: 'small' for h in SMALL})
+SKU.update({'almond-amaretti': 'LDN-AMA-12', 'lemon-drop': 'LDN-LDR-12', 'lemon-ricotta': 'LDN-LRC-12'})
 
 # Prices (CAD) kept in Shopify; never shown in the wholesale catalog. (amount, unit)
 PRICE = {h: (4.50, 'cookie') for h, *_ in FLAVOURS}
@@ -85,4 +85,12 @@ PRICE.update({
     'pistachio': (5.00, 'cookie'),
     'nutella': (4.50, 'cookie'),
     'almond-amaretti': (36.00, 'dozen'),
+    'lemon-ricotta': (36.00, 'dozen'),
+    'lemon-drop': (32.00, 'dozen'),
 })
+
+# Net weight per cookie
+WEIGHT = {'en': '4.5 oz (128 g)', 'fr': '4,5 oz (128 g)'}          # regular cookies
+WEIGHT_SMALL = {'en': '0.5 oz (14 g)', 'fr': '0,5 oz (14 g)'}     # small cookies, sold by the dozen
+WEIGHT_4PACK = {'en': '18 oz (510 g)', 'fr': '18 oz (510 g)'}
+GRAMS, GRAMS_DOZEN = 128, 170

@@ -65,7 +65,7 @@
             {%- if product.description != blank -%}<p class="cat-item__desc">{{ product.description | strip_html | truncatewords: 26 }}</p>{%- endif -%}
             {%- if product.tags contains 'size-small' -%}
               <dl class="cat-item__specs">
-                <div><dt>{{ 'catalog.size' | t }}</dt><dd>{{ 'catalog.small' | t }}</dd></div>
+                <div><dt>{{ 'catalog.net' | t }}</dt><dd>{{ section.settings.weight_small }}</dd></div>
                 <div><dt>{{ 'catalog.sold_by' | t }}</dt><dd>{{ 'catalog.dozen' | t }}</dd></div>
                 <div><dt>{{ 'catalog.shelf' | t }}</dt><dd>{{ 'catalog.days' | t | replace: '[n]', section.settings.shelf_days }}</dd></div>
               </dl>
@@ -95,7 +95,8 @@
   "settings": [
     { "type": "collection", "id": "collection", "label": "Catalog products", "info": "Defaults to the collection with the handle “flavours”. No prices are shown. Tag products cat-classic, cat-stuffed, cat-glazed, cat-specialty or cat-small for the filters, size-small for cookies sold by the dozen, and contains-nuts for the allergen note. The item code is the product's SKU." },
     { "type": "header", "content": "Specs shown on the products" },
-    { "type": "text", "id": "weight", "label": "Net weight", "default": "110 g" },
+    { "type": "text", "id": "weight", "label": "Net weight", "default": "4.5 oz (128 g)" },
+    { "type": "text", "id": "weight_small", "label": "Net weight, small cookies", "default": "0.5 oz (14 g)" },
     { "type": "number", "id": "case_units", "label": "Units per case", "default": 12 },
     { "type": "number", "id": "shelf_days", "label": "Shelf life in days", "default": 21 },
     { "type": "header", "content": "Catalog PDF" },

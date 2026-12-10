@@ -69,7 +69,7 @@ paste them into *English PDF link* and *French PDF link*. The download button ap
 | Oatmeal Chocolate Chunk | Avoine et chocolat |
 | Cookies & Cream | Biscuits et crème |
 | Apple Snickerdoodle | Snickerdoodle aux pommes |
-| Lemon Drop | Bouchée au citron |
+| Lemon Drop | Bouchées au citron |
 | Lemon Blueberry | Citron et bleuets |
 | Lemon Ricotta | Ricotta et citron |
 | Almond Amaretti | Amaretti aux amandes |
