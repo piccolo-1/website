@@ -188,7 +188,7 @@ table.spec { width: 100%; border-collapse: collapse; background: #fff; border-ra
 .home .allergens { margin-top: auto; }
 '''
 
-LIFE = '../assets/life/'
+LIFE = 'img/life/'
 
 def head(title, lang):
     return f'<div class="head"><h2>{e(L(title, lang))}</h2><span class="mark mark--word"></span></div>'
@@ -200,7 +200,7 @@ def story_page(lang):
     stats = [('120', '+', 'Stockists'), ('48', 'hr', 'From order to delivery'), ('12', '', 'Units per retail case'), ('21', 'days', 'Shelf life, wrapped')]
     found = ['Épiceries fines', 'Grocery stores', 'Independent cafés', 'Boutique hotels', 'Office pantries', 'Event caterers', 'Delis']
     unit = {'hr': 'h', 'days': 'jours', '+': '+', '': ''}
-    photos = ''.join(f'<img src="{LIFE}{f}.webp" alt="">' for f in ('hero-stack-trio', 'g-knife-cut', 'g-cookies-group'))
+    photos = ''.join(f'<img src="{LIFE}{f}.jpg" alt="">' for f in ('hero-stack-trio', 'g-knife-cut', 'g-cookies-group'))
     return f'''<section class="page story">
   {head('Our story', lang)}
   <h3 class="lead">{e(L("Started in Nadia's kitchen,", lang))} <em>{e(L('still made by hand.', lang))}</em></h3>
@@ -280,7 +280,7 @@ def home_page(lang, t, n):
     quotes = [('“They outsell everything else on our counter. Customers ask for them by name.”', 'Owner, independent coffee shop'),
               ('“The frozen dough is a game-changer. Warm cookies all afternoon with zero waste.”', 'Head chef, boutique hotel'),
               ("“Ordered a box of 12 for my mum's birthday. Gone in a day. Ordering again.”", 'Home customer')]
-    box_html = ''.join(f'''<div class="gbox">{f'<span class="badge">{e(L(b, lang))}</span>' if b else ''}<img src="{LIFE}{img}.webp" alt=""><h4>{e(L(name, lang))}</h4><p>{e(L(d, lang))}</p></div>''' for img, name, d, b in boxes)
+    box_html = ''.join(f'''<div class="gbox">{f'<span class="badge">{e(L(b, lang))}</span>' if b else ''}<img src="{LIFE}{img}.jpg" alt=""><h4>{e(L(name, lang))}</h4><p>{e(L(d, lang))}</p></div>''' for img, name, d, b in boxes)
     return f'''<section class="page home">
   {head('For home & gifting', lang)}
   <h3 class="lead">{e(L('Gift boxes and', lang))} <em>{e(L('build-your-own boxes.', lang))}</em></h3>
@@ -288,7 +288,7 @@ def home_page(lang, t, n):
   <ul class="claims">{''.join(f'<li>{e(L(p, lang))}</li>' for p in perks)}<li>{e(L('Order at', lang))} {CONTACT['web']}</li></ul>
   <div class="gboxes">{box_html}</div>
   <p class="eyebrow">{e(L('Fresh from the oven', lang))}</p>
-  <div class="gallery">{''.join(f'<img src="{LIFE}{g}.webp" alt="">' for g in gallery)}</div>
+  <div class="gallery">{''.join(f'<img src="{LIFE}{g}.jpg" alt="">' for g in gallery)}</div>
   <div class="quotes">{''.join(f'<figure><blockquote>{e(L(q, lang))}</blockquote><figcaption>{e(L(c, lang))}</figcaption></figure>' for q, c in quotes)}</div>
   <p class="allergens">{e(t['allergens'])}</p>
   <span class="pageno">{t['page']} {n}</span>
@@ -339,7 +339,7 @@ def build(lang):
         <div class="chips">{chips}{nuts}</div>
       </div>
     </article>'''
-        banner = f'<figure class="banner"><img src="{LIFE}tray-wide.webp" alt=""><figcaption>{e(L("Made to be broken open.", lang))}</figcaption></figure>'
+        banner = f'<figure class="banner"><img src="{LIFE}tray-wide.jpg" alt=""><figcaption>{e(L("Made to be broken open.", lang))}</figcaption></figure>'
         intro = f'<p class="note">{e(t["products_note"])}</p>' if n == 3 else ''
         pages.append(f'''<section class="page">
   <div class="head"><h2>{e(t['products'])}</h2><span class="mark mark--word"></span></div>

@@ -7,7 +7,7 @@ for (const lang of ['en', 'fr']) {
   const page = await browser.newPage();
   await page.goto(`${base}/catalog/print-${lang}.html`, { waitUntil: 'networkidle' });
   await page.evaluate(() => document.fonts.ready);
-  await page.pdf({ path: `assets/les-delices-nadia-catalog-${lang}.pdf`, format: 'Letter', printBackground: true });
+  await page.pdf({ path: new URL(`../assets/les-delices-nadia-catalog-${lang}.pdf`, import.meta.url).pathname, format: 'Letter', printBackground: true });
   if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/catalog-${lang}.png`, fullPage: true });
   console.log('saved', lang);
 }
