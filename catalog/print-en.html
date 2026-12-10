@@ -58,6 +58,61 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
 .pricing dt { font-size: 7pt; letter-spacing: .14em; text-transform: uppercase; opacity: .7; }
 .pricing dd { margin: 0 0 4pt; font-weight: 600; }
 .allergens { margin-top: auto; font-size: 8pt; color: var(--muted); border-top: 1px solid var(--line); padding-top: 10pt; }
+.cover__line { font-family: "Fraunces", Georgia, serif; font-style: italic; font-weight: 300; font-size: 20pt; color: #f0bcb4; margin: 14pt 0 0; }
+.lead { font-size: 24pt; line-height: 1.08; margin: 0 0 8pt; max-width: 6.2in; }
+.lead em { color: var(--burgundy); font-weight: 300; }
+.intro { font-size: 9.5pt; line-height: 1.5; color: #5f3036; margin: 0 0 14pt; max-width: 6.4in; }
+.small { font-size: 7.5pt; color: var(--muted); margin: 6pt 0 12pt; line-height: 1.4; }
+.page .eyebrow { margin-top: 4pt; }
+h4 { font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: 11.5pt; margin: 0 0 3pt; }
+.photos { display: grid; grid-template-columns: minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr); gap: 8pt; height: 3.3in; margin-bottom: 18pt; }
+.photos img, .gallery img, .gbox img { width: 100%; height: 100%; min-height: 0; object-fit: cover; border-radius: 10pt; display: block; }
+.pillars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14pt; margin-bottom: 16pt; }
+.pillars .num { font-family: "Fraunces", Georgia, serif; font-size: 18pt; color: var(--rose); display: block; margin-bottom: 4pt; }
+.pillars p, .why p, .steps p, .gbox p, .case li { font-size: 8.3pt; line-height: 1.45; color: #5f3036; margin: 0; }
+.story .found { margin-top: auto; }
+.grid--short { flex: 0 0 auto; grid-template-rows: repeat(2, 2.15in); margin-bottom: 12pt; }
+.banner { flex: 1; margin: 0 0 .15in; position: relative; border-radius: 12pt; overflow: hidden; min-height: 0; }
+.banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.banner figcaption { position: absolute; left: 16pt; bottom: 14pt; font-family: "Fraunces", Georgia, serif; font-style: italic; font-size: 22pt; color: #fff; text-shadow: 0 2px 12px rgba(0,0,0,.45); }
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); background: var(--burgundy); color: var(--cream); border-radius: 14pt; padding: 16pt 18pt; gap: 10pt; margin-bottom: 16pt; }
+.stats strong { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: 26pt; display: block; line-height: 1; }
+.stats small { font-size: 12pt; margin-left: 2pt; color: #f0bcb4; }
+.stats span { font-size: 8pt; opacity: .85; display: block; margin-top: 4pt; }
+.found ul, .claims { list-style: none; padding: 0; margin: 0 0 14pt; display: flex; flex-wrap: wrap; gap: 5pt; }
+.found li, .claims li { font-size: 8pt; font-weight: 600; padding: 4pt 9pt; border-radius: 99pt; background: #fff; color: var(--burgundy); border: 1px solid var(--line); }
+table.spec { width: 100%; border-collapse: collapse; background: #fff; border-radius: 10pt; overflow: hidden; font-size: 8pt; }
+.spec th { text-align: left; font-size: 6.5pt; letter-spacing: .1em; text-transform: uppercase; color: var(--cream); background: var(--burgundy); padding: 6pt 8pt; font-weight: 600; }
+.spec td { padding: 4.6pt 7pt; border-top: 1px solid var(--line); }
+.spec th { padding: 6pt 7pt; }
+.spec td { white-space: nowrap; }
+.spec td:first-child { font-weight: 600; }
+.why { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9pt; margin-top: auto; }
+.why > div, .case, .gbox { background: #fff; border-radius: 12pt; padding: 12pt 14pt; }
+.cases { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9pt; margin-bottom: 12pt; }
+.case { position: relative; }
+.case strong { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: 30pt; color: var(--burgundy); display: block; line-height: 1; margin-bottom: 4pt; }
+.case ul { padding-left: 12pt; margin: 4pt 0 0; }
+.case--hot { background: var(--burgundy); color: var(--cream); }
+.case--hot strong, .case--hot li { color: var(--cream); }
+.badge { position: absolute; top: 10pt; right: 10pt; font-size: 6.5pt; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; background: #f0bcb4; color: var(--burgundy); padding: 3pt 7pt; border-radius: 99pt; z-index: 1; }
+.offers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9pt; margin-bottom: 12pt; }
+.offers .box { padding: 11pt 14pt; }
+.offers .box h3 { font-size: 12pt; }
+.offers .box p { font-size: 8.5pt; }
+.steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12pt; }
+.steps span { display: inline-grid; place-items: center; width: 20pt; height: 20pt; border-radius: 50%; background: var(--burgundy); color: var(--cream); font-size: 9pt; font-weight: 600; margin-bottom: 6pt; }
+.order .pricing { margin-top: auto; }
+.gboxes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 9pt; margin-bottom: 14pt; }
+.gbox { position: relative; padding: 0 0 10pt; overflow: hidden; }
+.gbox img { height: 1.75in; border-radius: 0; margin-bottom: 8pt; }
+.gbox h4, .gbox p { padding: 0 10pt; }
+.gallery { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6pt; height: 1.45in; margin-bottom: 18pt; }
+.quotes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12pt; }
+.quotes figure { margin: 0; border-left: 2px solid var(--rose); padding-left: 10pt; }
+.quotes blockquote { margin: 0 0 6pt; font-family: "Fraunces", Georgia, serif; font-style: italic; font-size: 10.5pt; line-height: 1.35; }
+.quotes figcaption { font-size: 7.5pt; color: var(--muted); }
+.home .allergens { margin-top: auto; }
 </style></head><body>
 <section class="page cover">
   <span class="mark mark--full" role="img" aria-label="Les délices Nadia"></span>
@@ -65,9 +120,20 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
     <p class="eyebrow" style="color:#f0bcb4">2026</p>
     <h1>Wholesale catalog</h1>
     <p class="tag">Handmade cookies · Made in Montréal</p>
+    <p class="cover__line">Cookies worth putting on the counter.</p>
     <div class="cookies"><img src="img/cover-pistachio.jpg" alt=""><img src="img/cover-cookies-and-cream.jpg" alt=""><img src="img/cover-salted-chocolate-chunk.jpg" alt=""><img src="img/cover-almond-amaretti.jpg" alt=""><img src="img/cover-lemon-blueberry.jpg" alt=""></div>
   </div>
   <footer><span>lesdelicesnadia.com</span><span>hello@lesdelicesnadia.com</span><span>+1 (514) 000-0000</span></footer>
+</section>
+<section class="page story">
+  <div class="head"><h2>Our story</h2><span class="mark mark--word"></span></div>
+  <h3 class="lead">Started in Nadia&#x27;s kitchen, <em>still made by hand.</em></h3>
+  <p class="intro">What began as weekend batches for friends and family grew into a bakery supplying businesses and homes alike. The recipes haven&#x27;t changed, and neither has the way we make them.</p>
+  <div class="photos"><img src="../assets/life/hero-stack-trio.webp" alt=""><img src="../assets/life/g-knife-cut.webp" alt=""><img src="../assets/life/g-cookies-group.webp" alt=""></div>
+  <div class="pillars"><div><span class="num">01</span><h4>Proper ingredients</h4><p>Real butter, good chocolate in generous chunks, proper pistachio cream. No shortcuts.</p></div><div><span class="num">02</span><h4>Rested 48 hours</h4><p>Every batch of dough rests for two days. It deepens the toffee flavour and gives that crisp-edge, soft-centre bite.</p></div><div><span class="num">03</span><h4>Baked to order</h4><p>We bake against orders, not forecasts, so nothing sits on a shelf. What arrives with you was dough a day or two ago.</p></div></div>
+  <div class="stats"><div><strong>120<small>+</small></strong><span>Stockists</span></div><div><strong>48<small>hr</small></strong><span>From order to delivery</span></div><div><strong>12<small></small></strong><span>Units per retail case</span></div><div><strong>21<small>days</small></strong><span>Shelf life, wrapped</span></div></div>
+  <div class="found"><p class="eyebrow">Found in</p><ul><li>Épiceries fines</li><li>Grocery stores</li><li>Independent cafés</li><li>Boutique hotels</li><li>Office pantries</li><li>Event caterers</li><li>Delis</li></ul></div>
+  <span class="pageno">Page 2</span>
 </section>
 <section class="page">
   <div class="head"><h2>The range</h2><span class="mark mark--word"></span></div>
@@ -162,12 +228,12 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
       </div>
     </article>
   </div>
-  <span class="pageno">Page 2</span>
+  <span class="pageno">Page 3</span>
 </section>
 <section class="page">
   <div class="head"><h2>The range</h2><span class="mark mark--word"></span></div>
   
-  <div class="grid">
+  <div class="grid grid--short">
     <article class="item">
       <div class="item__img" style="--tint:#f6f0cf"><img src="img/lemon-drop.jpg" alt=""></div>
       <div class="item__body">
@@ -201,17 +267,43 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
         <div class="chips"><span>Box of 12</span><span class="nuts">⚠ Contains tree nuts</span></div>
       </div>
     </article>
-  </div>
-  <span class="pageno">Page 3</span>
+  </div><figure class="banner"><img src="../assets/life/tray-wide.webp" alt=""><figcaption>Made to be broken open.</figcaption></figure>
+  <span class="pageno">Page 4</span>
+</section>
+<section class="page wholesale">
+  <div class="head"><h2>Wholesale</h2><span class="mark mark--word"></span></div>
+  <h3 class="lead">The cookie your customers <em>come back for.</em></h3>
+  <p class="intro">From épiceries fines and grocery shelves to café counters and office pantries. Shelf-ready packaging for retail, bulk cases for food service, and custom boxes for events.</p>
+  <ul class="claims"><li>Made in Montréal</li><li>Individually wrapped</li><li>Bilingual EN/FR labels</li><li>Shelf-ready display trays</li><li>Fresh or frozen dough</li></ul>
+  <p class="eyebrow">Product specs</p>
+  <table class="spec"><thead><tr><th>Product</th><th>Format</th><th>Net wt</th><th>Units / case</th><th>Shelf life</th><th>Storage</th></tr></thead><tbody><tr><td>Salted Chocolate Chunk</td><td>Single, wrapped</td><td>4.5 oz (128 g)</td><td>12</td><td>21 days</td><td>Ambient</td></tr><tr><td>Nutella</td><td>Single, wrapped</td><td>4.5 oz (128 g)</td><td>12</td><td>21 days</td><td>Ambient</td></tr><tr><td>Pistachio</td><td>Single, wrapped</td><td>4.5 oz (128 g)</td><td>12</td><td>21 days</td><td>Ambient</td></tr><tr><td>Oatmeal Chocolate Chunk</td><td>Single, wrapped</td><td>4.5 oz (128 g)</td><td>12</td><td>21 days</td><td>Ambient</td></tr><tr><td>Cookies &amp; Cream</td><td>Single, wrapped</td><td>4.5 oz (128 g)</td><td>12</td><td>21 days</td><td>Ambient</td></tr><tr><td>Apple Snickerdoodle</td><td>Single, wrapped</td><td>4.5 oz (128 g)</td><td>12</td><td>21 days</td><td>Ambient</td></tr><tr><td>Lemon Drop</td><td>Box of 12, small</td><td>0.5 oz (14 g) each</td><td>—</td><td>21 days</td><td>Ambient</td></tr><tr><td>Lemon Blueberry</td><td>Single, wrapped</td><td>4.5 oz (128 g)</td><td>12</td><td>21 days</td><td>Ambient</td></tr><tr><td>Lemon Ricotta</td><td>Box of 12, small</td><td>0.5 oz (14 g) each</td><td>—</td><td>21 days</td><td>Ambient</td></tr><tr><td>Almond Amaretti</td><td>Box of 12, small</td><td>0.5 oz (14 g) each</td><td>—</td><td>21 days</td><td>Ambient</td></tr><tr><td>Salted Pistachio</td><td>Single, wrapped</td><td>4.5 oz (128 g)</td><td>12</td><td>21 days</td><td>Ambient</td></tr><tr><td>Assorted 4-pack</td><td>Gift box</td><td>18 oz (510 g)</td><td>6</td><td>21 days</td><td>Ambient</td></tr><tr><td>Display tray</td><td>12 singles, shelf-ready</td><td>54 oz (1.54 kg)</td><td>1</td><td>21 days</td><td>Ambient</td></tr></tbody></table>
+  <p class="small">UPC codes, nutrition facts and full ingredient lists are on our sell sheet. Contains wheat, milk and egg; pistachio, almond and hazelnut flavours contain tree nuts.</p>
+  <div class="why"><div><h4>Built for the shelf</h4><p>Individually wrapped singles and display trays that go straight from case to counter.</p></div><div><h4>Québec-ready labels</h4><p>Bilingual English and French packaging on every product.</p></div><div><h4>Sell-through support</h4><p>Shelf talkers, product photos and in-store tasting days for new stockists.</p></div><div><h4>Reliable supply</h4><p>Standing orders and direct delivery across Greater Montréal.</p></div></div>
+  <span class="pageno">Page 5</span>
 </section>
 <section class="page order">
   <div class="head"><h2>Formats &amp; ordering</h2><span class="mark mark--word"></span></div>
-  <div class="formats"><div class="box"><h3>Baked &amp; individually wrapped</h3><p>4.5 oz (128 g) · 12 per case · 21 days at room temperature. Bilingual EN/FR labels.</p></div><div class="box"><h3>Frozen dough</h3><p>Pre-portioned dough balls. Bake from frozen in 12 minutes. Keeps 6 months frozen.</p></div><div class="box"><h3>Shelf-ready display tray</h3><p>12 wrapped singles in a tray that goes straight from case to counter.</p></div><div class="box"><h3>Assorted 4-pack gift box</h3><p>18 oz (510 g) · 6 per case.</p></div><div class="box"><h3>Cafés &amp; food service</h3><p>Cases of 24, 48 or 96+ cookies, any mix of flavours, weekly standing orders.</p></div><div class="box"><h3>Corporate &amp; events</h3><p>Branded gift boxes, logo cookies and white label for larger accounts.</p></div></div>
+  <p class="eyebrow">Cafés &amp; food service</p>
+  <div class="cases"><div class="case"><strong>24</strong><h4>Starter case</h4><ul><li>Up to 2 flavours</li><li>Baked or frozen dough</li><li>Ideal for trialling a counter</li></ul></div><div class="case case--hot"><span class="badge">Most popular</span><strong>48</strong><h4>Café case</h4><ul><li>Mix all flavours</li><li>Weekly standing orders</li><li>Free display cards &amp; menu photos</li></ul></div><div class="case"><strong>96+</strong><h4>Volume</h4><ul><li>Any mix, any volume</li><li>Tiered pricing</li><li>30-day terms</li></ul></div></div>
+  <div class="offers"><div class="box"><h3>Baked &amp; delivered</h3><p>Fully baked, wrapped or loose for display. Great for grab-and-go counters.</p></div><div class="box"><h3>Frozen dough</h3><p>Pre-portioned dough balls. Bake from frozen in 12 minutes for warm cookies all day.</p></div><div class="box"><h3>Branded gift boxes</h3><p>Boxes with your logo, a printed note and your choice of flavours. For clients, teams and launches.</p></div><div class="box"><h3>White label</h3><p>Your brand, our bake. Recipe development and packaging support for larger accounts.</p></div></div>
+  <p class="eyebrow">How it works</p>
+  <ol class="steps"><li><span>1</span><h4>Get in touch</h4><p>Tell us about your stores or business and volumes.</p></li><li><span>2</span><h4>Taste the range</h4><p>We send our sell sheet and a free sample box.</p></li><li><span>3</span><h4>Set up your account</h4><p>Simple case pricing, standing orders, 30-day terms.</p></li><li><span>4</span><h4>Watch them sell</h4><p>Shelf talkers, photos and tasting days included.</p></li></ol>
   <div class="pricing">
     <div><h3><em>Pricing on request</em></h3><p>Tell us your business type, locations and volumes, and we’ll send case pricing and a free sample box within one working day.</p></div>
     <dl><dt>Contact</dt><dd>hello@lesdelicesnadia.com</dd><dd>+1 (514) 000-0000</dd><dd>lesdelicesnadia.com</dd></dl>
   </div>
+  <span class="pageno">Page 6</span>
+</section>
+<section class="page home">
+  <div class="head"><h2>For home &amp; gifting</h2><span class="mark mark--word"></span></div>
+  <h3 class="lead">Gift boxes and <em>build-your-own boxes.</em></h3>
+  <p class="intro">Small batches for birthdays, thank-yous and treats, delivered or ready for pickup. Branded versions of every box are available for corporate gifting.</p>
+  <ul class="claims"><li>Boxes of 4, 6 or 12</li><li>Nationwide delivery</li><li>Local collection available</li><li>Order at lesdelicesnadia.com</li></ul>
+  <div class="gboxes"><div class="gbox"><img src="../assets/life/box-taster.webp" alt=""><h4>The Taster</h4><p>4 cookies · Salted Chocolate Chunk</p></div><div class="gbox"><span class="badge">Most gifted</span><img src="../assets/life/box-gift.webp" alt=""><h4>The Gift Box</h4><p>6 cookies · ribbon &amp; handwritten note</p></div><div class="gbox"><img src="../assets/life/box-collection.webp" alt=""><h4>The Full Collection</h4><p>12 cookies · a mix of our favourites</p></div><div class="gbox"><img src="../assets/life/tray-wide.webp" alt=""><h4>Build your own box</h4><p>Choose a size, then pick any mix of flavours.</p></div></div>
+  <p class="eyebrow">Fresh from the oven</p>
+  <div class="gallery"><img src="../assets/life/g-nutella-drizzle.webp" alt=""><img src="../assets/life/g-pistachio-close.webp" alt=""><img src="../assets/life/g-almond-sugar.webp" alt=""><img src="../assets/life/g-blueberry-side.webp" alt=""><img src="../assets/life/g-sea-salt.webp" alt=""><img src="../assets/life/g-hand-nutella.webp" alt=""></div>
+  <div class="quotes"><figure><blockquote>“They outsell everything else on our counter. Customers ask for them by name.”</blockquote><figcaption>Owner, independent coffee shop</figcaption></figure><figure><blockquote>“The frozen dough is a game-changer. Warm cookies all afternoon with zero waste.”</blockquote><figcaption>Head chef, boutique hotel</figcaption></figure><figure><blockquote>“Ordered a box of 12 for my mum&#x27;s birthday. Gone in a day. Ordering again.”</blockquote><figcaption>Home customer</figcaption></figure></div>
   <p class="allergens">All products contain wheat, milk and egg and are made in a facility that handles tree nuts.</p>
-  <span class="pageno">Page 4</span>
+  <span class="pageno">Page 7</span>
 </section>
 </body></html>

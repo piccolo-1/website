@@ -94,3 +94,4 @@ WEIGHT = {'en': '4.5 oz (128 g)', 'fr': '4,5 oz (128 g)'}          # regular coo
 WEIGHT_SMALL = {'en': '0.5 oz (14 g)', 'fr': '0,5 oz (14 g)'}     # small cookies, sold by the dozen
 WEIGHT_4PACK = {'en': '18 oz (510 g)', 'fr': '18 oz (510 g)'}
 GRAMS, GRAMS_DOZEN = 128, 170
+WEIGHT_TRAY = {'en': '54 oz (1.54 kg)', 'fr': '54 oz (1,54 kg)'}   # 12 regular cookies

@@ -120,7 +120,7 @@ const FR = {
   'Gift box': 'Boîte-cadeau',
   'Display tray': 'Présentoir',
   '12 singles, shelf-ready': '12 unités, prêt pour la tablette',
-  '1.32 kg': '1,32 kg',
+  '54 oz (1.54 kg)': '54 oz (1,54 kg)',
   '$4.99 / unit': '4,99 $ / unité',
   'UPC codes, nutrition facts and full ingredient lists are on our sell sheet. Contains wheat, milk and egg; pistachio, almond and hazelnut flavours contain tree nuts.':
     'Les codes CUP, valeurs nutritives et listes complètes d’ingrédients figurent sur notre fiche produit. Contient : blé, lait et œufs; les saveurs à la pistache, aux amandes et à la noisette contiennent des noix.',

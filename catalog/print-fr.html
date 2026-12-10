@@ -58,6 +58,61 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
 .pricing dt { font-size: 7pt; letter-spacing: .14em; text-transform: uppercase; opacity: .7; }
 .pricing dd { margin: 0 0 4pt; font-weight: 600; }
 .allergens { margin-top: auto; font-size: 8pt; color: var(--muted); border-top: 1px solid var(--line); padding-top: 10pt; }
+.cover__line { font-family: "Fraunces", Georgia, serif; font-style: italic; font-weight: 300; font-size: 20pt; color: #f0bcb4; margin: 14pt 0 0; }
+.lead { font-size: 24pt; line-height: 1.08; margin: 0 0 8pt; max-width: 6.2in; }
+.lead em { color: var(--burgundy); font-weight: 300; }
+.intro { font-size: 9.5pt; line-height: 1.5; color: #5f3036; margin: 0 0 14pt; max-width: 6.4in; }
+.small { font-size: 7.5pt; color: var(--muted); margin: 6pt 0 12pt; line-height: 1.4; }
+.page .eyebrow { margin-top: 4pt; }
+h4 { font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: 11.5pt; margin: 0 0 3pt; }
+.photos { display: grid; grid-template-columns: minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr); gap: 8pt; height: 3.3in; margin-bottom: 18pt; }
+.photos img, .gallery img, .gbox img { width: 100%; height: 100%; min-height: 0; object-fit: cover; border-radius: 10pt; display: block; }
+.pillars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14pt; margin-bottom: 16pt; }
+.pillars .num { font-family: "Fraunces", Georgia, serif; font-size: 18pt; color: var(--rose); display: block; margin-bottom: 4pt; }
+.pillars p, .why p, .steps p, .gbox p, .case li { font-size: 8.3pt; line-height: 1.45; color: #5f3036; margin: 0; }
+.story .found { margin-top: auto; }
+.grid--short { flex: 0 0 auto; grid-template-rows: repeat(2, 2.15in); margin-bottom: 12pt; }
+.banner { flex: 1; margin: 0 0 .15in; position: relative; border-radius: 12pt; overflow: hidden; min-height: 0; }
+.banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.banner figcaption { position: absolute; left: 16pt; bottom: 14pt; font-family: "Fraunces", Georgia, serif; font-style: italic; font-size: 22pt; color: #fff; text-shadow: 0 2px 12px rgba(0,0,0,.45); }
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); background: var(--burgundy); color: var(--cream); border-radius: 14pt; padding: 16pt 18pt; gap: 10pt; margin-bottom: 16pt; }
+.stats strong { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: 26pt; display: block; line-height: 1; }
+.stats small { font-size: 12pt; margin-left: 2pt; color: #f0bcb4; }
+.stats span { font-size: 8pt; opacity: .85; display: block; margin-top: 4pt; }
+.found ul, .claims { list-style: none; padding: 0; margin: 0 0 14pt; display: flex; flex-wrap: wrap; gap: 5pt; }
+.found li, .claims li { font-size: 8pt; font-weight: 600; padding: 4pt 9pt; border-radius: 99pt; background: #fff; color: var(--burgundy); border: 1px solid var(--line); }
+table.spec { width: 100%; border-collapse: collapse; background: #fff; border-radius: 10pt; overflow: hidden; font-size: 8pt; }
+.spec th { text-align: left; font-size: 6.5pt; letter-spacing: .1em; text-transform: uppercase; color: var(--cream); background: var(--burgundy); padding: 6pt 8pt; font-weight: 600; }
+.spec td { padding: 4.6pt 7pt; border-top: 1px solid var(--line); }
+.spec th { padding: 6pt 7pt; }
+.spec td { white-space: nowrap; }
+.spec td:first-child { font-weight: 600; }
+.why { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9pt; margin-top: auto; }
+.why > div, .case, .gbox { background: #fff; border-radius: 12pt; padding: 12pt 14pt; }
+.cases { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9pt; margin-bottom: 12pt; }
+.case { position: relative; }
+.case strong { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: 30pt; color: var(--burgundy); display: block; line-height: 1; margin-bottom: 4pt; }
+.case ul { padding-left: 12pt; margin: 4pt 0 0; }
+.case--hot { background: var(--burgundy); color: var(--cream); }
+.case--hot strong, .case--hot li { color: var(--cream); }
+.badge { position: absolute; top: 10pt; right: 10pt; font-size: 6.5pt; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; background: #f0bcb4; color: var(--burgundy); padding: 3pt 7pt; border-radius: 99pt; z-index: 1; }
+.offers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9pt; margin-bottom: 12pt; }
+.offers .box { padding: 11pt 14pt; }
+.offers .box h3 { font-size: 12pt; }
+.offers .box p { font-size: 8.5pt; }
+.steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12pt; }
+.steps span { display: inline-grid; place-items: center; width: 20pt; height: 20pt; border-radius: 50%; background: var(--burgundy); color: var(--cream); font-size: 9pt; font-weight: 600; margin-bottom: 6pt; }
+.order .pricing { margin-top: auto; }
+.gboxes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 9pt; margin-bottom: 14pt; }
+.gbox { position: relative; padding: 0 0 10pt; overflow: hidden; }
+.gbox img { height: 1.75in; border-radius: 0; margin-bottom: 8pt; }
+.gbox h4, .gbox p { padding: 0 10pt; }
+.gallery { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6pt; height: 1.45in; margin-bottom: 18pt; }
+.quotes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12pt; }
+.quotes figure { margin: 0; border-left: 2px solid var(--rose); padding-left: 10pt; }
+.quotes blockquote { margin: 0 0 6pt; font-family: "Fraunces", Georgia, serif; font-style: italic; font-size: 10.5pt; line-height: 1.35; }
+.quotes figcaption { font-size: 7.5pt; color: var(--muted); }
+.home .allergens { margin-top: auto; }
 </style></head><body>
 <section class="page cover">
   <span class="mark mark--full" role="img" aria-label="Les délices Nadia"></span>
@@ -65,9 +120,20 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
     <p class="eyebrow" style="color:#f0bcb4">2026</p>
     <h1>Catalogue de gros</h1>
     <p class="tag">Biscuits faits à la main · Fait à Montréal</p>
+    <p class="cover__line">Des biscuits dignes de votre comptoir.</p>
     <div class="cookies"><img src="img/cover-pistachio.jpg" alt=""><img src="img/cover-cookies-and-cream.jpg" alt=""><img src="img/cover-salted-chocolate-chunk.jpg" alt=""><img src="img/cover-almond-amaretti.jpg" alt=""><img src="img/cover-lemon-blueberry.jpg" alt=""></div>
   </div>
   <footer><span>lesdelicesnadia.com</span><span>hello@lesdelicesnadia.com</span><span>+1 (514) 000-0000</span></footer>
+</section>
+<section class="page story">
+  <div class="head"><h2>Notre histoire</h2><span class="mark mark--word"></span></div>
+  <h3 class="lead">Né dans la cuisine de Nadia, <em>toujours fait à la main.</em></h3>
+  <p class="intro">Ce qui a commencé par des fournées de fin de semaine pour la famille et les amis est devenu une biscuiterie qui sert autant les commerces que les particuliers. Les recettes n’ont pas changé, ni notre façon de les préparer.</p>
+  <div class="photos"><img src="../assets/life/hero-stack-trio.webp" alt=""><img src="../assets/life/g-knife-cut.webp" alt=""><img src="../assets/life/g-cookies-group.webp" alt=""></div>
+  <div class="pillars"><div><span class="num">01</span><h4>De vrais ingrédients</h4><p>Du vrai beurre, du bon chocolat en gros morceaux, une vraie crème de pistache. Aucun raccourci.</p></div><div><span class="num">02</span><h4>Repos de 48 heures</h4><p>Chaque fournée de pâte repose deux jours. Les notes de caramel s’intensifient et on obtient ces bords croustillants et ce cœur moelleux.</p></div><div><span class="num">03</span><h4>Cuits sur commande</h4><p>Nous cuisons selon les commandes, pas selon des prévisions : rien n’attend sur une tablette. Ce que vous recevez était encore de la pâte il y a un jour ou deux.</p></div></div>
+  <div class="stats"><div><strong>120<small>+</small></strong><span>Points de vente</span></div><div><strong>48<small>h</small></strong><span>De la commande à la livraison</span></div><div><strong>12<small></small></strong><span>Unités par caisse de détail</span></div><div><strong>21<small>jours</small></strong><span>Conservation, emballé</span></div></div>
+  <div class="found"><p class="eyebrow">On nous trouve dans</p><ul><li>Épiceries fines</li><li>Épiceries</li><li>Cafés indépendants</li><li>Hôtels-boutiques</li><li>Cuisinettes de bureau</li><li>Traiteurs</li><li>Charcuteries fines</li></ul></div>
+  <span class="pageno">Page 2</span>
 </section>
 <section class="page">
   <div class="head"><h2>La gamme</h2><span class="mark mark--word"></span></div>
@@ -162,12 +228,12 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
       </div>
     </article>
   </div>
-  <span class="pageno">Page 2</span>
+  <span class="pageno">Page 3</span>
 </section>
 <section class="page">
   <div class="head"><h2>La gamme</h2><span class="mark mark--word"></span></div>
   
-  <div class="grid">
+  <div class="grid grid--short">
     <article class="item">
       <div class="item__img" style="--tint:#f6f0cf"><img src="img/lemon-drop.jpg" alt=""></div>
       <div class="item__body">
@@ -201,17 +267,43 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
         <div class="chips"><span>Boîte de 12</span><span class="nuts">⚠ Contient des noix</span></div>
       </div>
     </article>
-  </div>
-  <span class="pageno">Page 3</span>
+  </div><figure class="banner"><img src="../assets/life/tray-wide.webp" alt=""><figcaption>Faits pour être partagés.</figcaption></figure>
+  <span class="pageno">Page 4</span>
+</section>
+<section class="page wholesale">
+  <div class="head"><h2>Vente en gros</h2><span class="mark mark--word"></span></div>
+  <h3 class="lead">Le biscuit que vos clients <em>reviennent chercher.</em></h3>
+  <p class="intro">Des épiceries fines aux tablettes d’épicerie, des comptoirs de café aux cuisinettes de bureau. Emballages prêts pour la tablette, caisses en vrac pour la restauration et boîtes personnalisées pour vos événements.</p>
+  <ul class="claims"><li>Fait à Montréal</li><li>Emballés individuellement</li><li>Étiquettes bilingues FR/EN</li><li>Présentoirs prêts pour la tablette</li><li>Frais ou en pâte congelée</li></ul>
+  <p class="eyebrow">Fiche technique</p>
+  <table class="spec"><thead><tr><th>Produit</th><th>Format</th><th>Poids net</th><th>Unités / caisse</th><th>Durée de conservation</th><th>Entreposage</th></tr></thead><tbody><tr><td>Chocolat &amp; fleur de sel</td><td>À l’unité, emballé</td><td>4,5 oz (128 g)</td><td>12</td><td>21 jours</td><td>Ambiante</td></tr><tr><td>Nutella</td><td>À l’unité, emballé</td><td>4,5 oz (128 g)</td><td>12</td><td>21 jours</td><td>Ambiante</td></tr><tr><td>Pistache</td><td>À l’unité, emballé</td><td>4,5 oz (128 g)</td><td>12</td><td>21 jours</td><td>Ambiante</td></tr><tr><td>Avoine et chocolat</td><td>À l’unité, emballé</td><td>4,5 oz (128 g)</td><td>12</td><td>21 jours</td><td>Ambiante</td></tr><tr><td>Biscuits et crème</td><td>À l’unité, emballé</td><td>4,5 oz (128 g)</td><td>12</td><td>21 jours</td><td>Ambiante</td></tr><tr><td>Snickerdoodle aux pommes</td><td>À l’unité, emballé</td><td>4,5 oz (128 g)</td><td>12</td><td>21 jours</td><td>Ambiante</td></tr><tr><td>Bouchées au citron</td><td>Boîte de 12, petits</td><td>0,5 oz (14 g) chacun</td><td>—</td><td>21 jours</td><td>Ambiante</td></tr><tr><td>Citron et bleuets</td><td>À l’unité, emballé</td><td>4,5 oz (128 g)</td><td>12</td><td>21 jours</td><td>Ambiante</td></tr><tr><td>Ricotta et citron</td><td>Boîte de 12, petits</td><td>0,5 oz (14 g) chacun</td><td>—</td><td>21 jours</td><td>Ambiante</td></tr><tr><td>Amaretti aux amandes</td><td>Boîte de 12, petits</td><td>0,5 oz (14 g) chacun</td><td>—</td><td>21 jours</td><td>Ambiante</td></tr><tr><td>Pistache et fleur de sel</td><td>À l’unité, emballé</td><td>4,5 oz (128 g)</td><td>12</td><td>21 jours</td><td>Ambiante</td></tr><tr><td>Assortiment de 4</td><td>Boîte-cadeau</td><td>18 oz (510 g)</td><td>6</td><td>21 jours</td><td>Ambiante</td></tr><tr><td>Présentoir</td><td>12 unités, prêt pour la tablette</td><td>54 oz (1,54 kg)</td><td>1</td><td>21 jours</td><td>Ambiante</td></tr></tbody></table>
+  <p class="small">Les codes CUP, valeurs nutritives et listes complètes d’ingrédients figurent sur notre fiche produit. Contient : blé, lait et œufs; les saveurs à la pistache, aux amandes et à la noisette contiennent des noix.</p>
+  <div class="why"><div><h4>Conçu pour la tablette</h4><p>Biscuits emballés individuellement et présentoirs qui passent directement de la caisse au comptoir.</p></div><div><h4>Étiquetage conforme au Québec</h4><p>Emballage bilingue français et anglais sur chaque produit.</p></div><div><h4>Soutien aux ventes</h4><p>Affichettes de tablette, photos des produits et journées de dégustation en magasin pour les nouveaux revendeurs.</p></div><div><h4>Approvisionnement fiable</h4><p>Commandes récurrentes et livraison directe dans le Grand Montréal.</p></div></div>
+  <span class="pageno">Page 5</span>
 </section>
 <section class="page order">
   <div class="head"><h2>Formats et commandes</h2><span class="mark mark--word"></span></div>
-  <div class="formats"><div class="box"><h3>Cuits et emballés individuellement</h3><p>4,5 oz (128 g) · 12 par caisse · 21 jours à température ambiante. Étiquettes bilingues FR/EN.</p></div><div class="box"><h3>Pâte congelée</h3><p>Boules de pâte portionnées. Cuisson directement du congélateur en 12 minutes. Se conserve 6 mois congelée.</p></div><div class="box"><h3>Présentoir prêt pour la tablette</h3><p>12 biscuits emballés dans un présentoir qui passe directement de la caisse au comptoir.</p></div><div class="box"><h3>Boîte-cadeau assortie de 4</h3><p>18 oz (510 g) · 6 par caisse.</p></div><div class="box"><h3>Cafés et restauration</h3><p>Caisses de 24, 48 ou 96+ biscuits, toutes les saveurs au choix, commandes hebdomadaires récurrentes.</p></div><div class="box"><h3>Entreprises et événements</h3><p>Boîtes-cadeaux personnalisées, biscuits à votre logo et marque blanche pour les grands comptes.</p></div></div>
+  <p class="eyebrow">Cafés et restauration</p>
+  <div class="cases"><div class="case"><strong>24</strong><h4>Caisse découverte</h4><ul><li>Jusqu’à 2 saveurs</li><li>Cuits ou en pâte congelée</li><li>Idéal pour un essai au comptoir</li></ul></div><div class="case case--hot"><span class="badge">Le plus populaire</span><strong>48</strong><h4>Caisse café</h4><ul><li>Toutes les saveurs au choix</li><li>Commandes hebdomadaires récurrentes</li><li>Cartons de présentation et photos de menu offerts</li></ul></div><div class="case"><strong>96+</strong><h4>Volume</h4><ul><li>Tous les mélanges, tous les volumes</li><li>Prix dégressifs</li><li>Paiement à 30 jours</li></ul></div></div>
+  <div class="offers"><div class="box"><h3>Cuits et livrés</h3><p>Entièrement cuits, emballés ou en vrac pour la présentation. Parfaits pour les comptoirs à emporter.</p></div><div class="box"><h3>Pâte congelée</h3><p>Boules de pâte déjà portionnées. Cuisson directement du congélateur en 12 minutes pour des biscuits chauds toute la journée.</p></div><div class="box"><h3>Boîtes-cadeaux personnalisées</h3><p>Boîtes à votre logo, avec un mot imprimé et les saveurs de votre choix. Pour vos clients, vos équipes et vos lancements.</p></div><div class="box"><h3>Marque blanche</h3><p>Votre marque, notre cuisson. Développement de recettes et soutien à l’emballage pour les grands comptes.</p></div></div>
+  <p class="eyebrow">Comment ça marche</p>
+  <ol class="steps"><li><span>1</span><h4>Écrivez-nous</h4><p>Parlez-nous de vos magasins ou de votre entreprise et de vos volumes.</p></li><li><span>2</span><h4>Goûtez la gamme</h4><p>Nous vous envoyons notre fiche produit et une boîte d’échantillons gratuite.</p></li><li><span>3</span><h4>Ouvrez votre compte</h4><p>Prix simples à la caisse, commandes récurrentes, paiement à 30 jours.</p></li><li><span>4</span><h4>Regardez-les partir</h4><p>Affichettes, photos et journées de dégustation incluses.</p></li></ol>
   <div class="pricing">
     <div><h3><em>Prix sur demande</em></h3><p>Indiquez-nous votre type d’entreprise, vos emplacements et vos volumes : nous vous enverrons nos prix à la caisse et une boîte d’échantillons gratuite en un jour ouvrable.</p></div>
     <dl><dt>Contact</dt><dd>hello@lesdelicesnadia.com</dd><dd>+1 (514) 000-0000</dd><dd>lesdelicesnadia.com</dd></dl>
   </div>
+  <span class="pageno">Page 6</span>
+</section>
+<section class="page home">
+  <div class="head"><h2>Pour la maison et les cadeaux</h2><span class="mark mark--word"></span></div>
+  <h3 class="lead">Boîtes-cadeaux et <em>boîtes à composer.</em></h3>
+  <p class="intro">Petites fournées pour les anniversaires, les remerciements et les petites gâteries, livrées ou prêtes à cueillir. Chaque boîte existe aussi en version personnalisée pour les cadeaux d’entreprise.</p>
+  <ul class="claims"><li>Boîtes de 4, 6 ou 12</li><li>Livraison partout au pays</li><li>Cueillette sur place possible</li><li>Commandez sur lesdelicesnadia.com</li></ul>
+  <div class="gboxes"><div class="gbox"><img src="../assets/life/box-taster.webp" alt=""><h4>La Découverte</h4><p>4 biscuits · Chocolat &amp; fleur de sel</p></div><div class="gbox"><span class="badge">Le plus offert</span><img src="../assets/life/box-gift.webp" alt=""><h4>La Boîte-cadeau</h4><p>6 biscuits · ruban et mot écrit à la main</p></div><div class="gbox"><img src="../assets/life/box-collection.webp" alt=""><h4>La Collection complète</h4><p>12 biscuits · un mélange de nos préférés</p></div><div class="gbox"><img src="../assets/life/tray-wide.webp" alt=""><h4>Composez votre boîte</h4><p>Choisissez un format, puis composez votre mélange de saveurs.</p></div></div>
+  <p class="eyebrow">Tout juste sortis du four</p>
+  <div class="gallery"><img src="../assets/life/g-nutella-drizzle.webp" alt=""><img src="../assets/life/g-pistachio-close.webp" alt=""><img src="../assets/life/g-almond-sugar.webp" alt=""><img src="../assets/life/g-blueberry-side.webp" alt=""><img src="../assets/life/g-sea-salt.webp" alt=""><img src="../assets/life/g-hand-nutella.webp" alt=""></div>
+  <div class="quotes"><figure><blockquote>« Ils se vendent mieux que tout le reste sur notre comptoir. Les clients les demandent par leur nom. »</blockquote><figcaption>Propriétaire, café indépendant</figcaption></figure><figure><blockquote>« La pâte congelée change tout. Des biscuits chauds tout l’après-midi, sans aucun gaspillage. »</blockquote><figcaption>Chef, hôtel-boutique</figcaption></figure><figure><blockquote>« J’ai commandé une boîte de 12 pour l’anniversaire de ma mère. Disparue en une journée. Je recommande! »</blockquote><figcaption>Cliente</figcaption></figure></div>
   <p class="allergens">Tous nos produits contiennent du blé, du lait et des œufs et sont fabriqués dans un établissement qui manipule des noix.</p>
-  <span class="pageno">Page 4</span>
+  <span class="pageno">Page 7</span>
 </section>
 </body></html>
