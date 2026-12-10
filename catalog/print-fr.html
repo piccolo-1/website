@@ -28,12 +28,12 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
 .head h2 { font-size: 24pt; }
 .head .mark--word { width: .9in; color: var(--burgundy); }
 .note { font-size: 9pt; color: var(--muted); margin: -6pt 0 12pt; }
-.grid { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(4, 1fr); gap: 9pt; flex: 1; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(4, minmax(0, 1fr)); gap: 9pt; flex: 1; min-height: 0; margin-bottom: .15in; }
 .item { background: #fff; border-radius: 12pt; display: grid; grid-template-columns: 1.3in 1fr; overflow: hidden; }
 .item__img { background: var(--tint); display: grid; place-items: center; }
 .item__img img { width: 92%; }
-.item__body { padding: 8pt 11pt; display: flex; flex-direction: column; gap: 3pt; min-width: 0; }
-.meta { font-size: 6.5pt; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.item__body { padding: 7pt 11pt; display: flex; flex-direction: column; gap: 2pt; min-width: 0; }
+.meta { font-size: 6.2pt; letter-spacing: .1em; white-space: nowrap; text-transform: uppercase; color: var(--muted); font-weight: 600; }
 .item h3 { font-size: 13pt; line-height: 1.1; }
 .alt { font-size: 7.5pt; color: var(--muted); font-style: italic; margin-top: -2pt; }
 .desc { font-size: 7.4pt; line-height: 1.35; color: #5f3036; margin: 0; }
@@ -65,7 +65,7 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
     <p class="eyebrow" style="color:#f0bcb4">2026</p>
     <h1>Catalogue de gros</h1>
     <p class="tag">Biscuits faits à la main · Fait à Montréal</p>
-    <div class="cookies"><img src="img/cover-pistachio-stuffed.jpg" alt=""><img src="img/cover-cookies-and-cream.jpg" alt=""><img src="img/cover-salted-chocolate-chunk.jpg" alt=""><img src="img/cover-almond-amaretti.jpg" alt=""><img src="img/cover-blueberry-glazed.jpg" alt=""></div>
+    <div class="cookies"><img src="img/cover-pistachio.jpg" alt=""><img src="img/cover-cookies-and-cream.jpg" alt=""><img src="img/cover-salted-chocolate-chunk.jpg" alt=""><img src="img/cover-almond-amaretti.jpg" alt=""><img src="img/cover-lemon-blueberry.jpg" alt=""></div>
   </div>
   <footer><span>lesdelicesnadia.com</span><span>hello@lesdelicesnadia.com</span><span>+1 (514) 000-0000</span></footer>
 </section>
@@ -85,22 +85,22 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
       </div>
     </article>
     <article class="item">
-      <div class="item__img" style="--tint:#eddcd0"><img src="img/chocolate-stuffed.jpg" alt=""></div>
+      <div class="item__img" style="--tint:#eddcd0"><img src="img/nutella.jpg" alt=""></div>
       <div class="item__body">
-        <p class="meta">Article LDN-CHS-1 · Fourrés</p>
-        <h3>Fourré au chocolat</h3>
-        <p class="alt">Chocolate Stuffed</p>
-        <p class="desc">Épais et moelleux, au cœur fondant chocolat-noisette, avec un filet de chocolat au lait.</p>
+        <p class="meta">Article LDN-NUT-1 · Fourrés</p>
+        <h3>Nutella</h3>
+        <p class="alt">Nutella</p>
+        <p class="desc">Épais et moelleux, au cœur fondant de Nutella, avec un filet de chocolat au lait.</p>
         <dl class="specs"><div><dt>Poids net</dt><dd>110 g</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
         <div class="chips"><span>Cuit, emballé</span><span>Pâte congelée</span><span class="nuts">⚠ Contient des noix</span></div>
       </div>
     </article>
     <article class="item">
-      <div class="item__img" style="--tint:#e5ead3"><img src="img/pistachio-stuffed.jpg" alt=""></div>
+      <div class="item__img" style="--tint:#e5ead3"><img src="img/pistachio.jpg" alt=""></div>
       <div class="item__body">
         <p class="meta">Article LDN-PIS-1 · Fourrés</p>
-        <h3>Fourré à la pistache</h3>
-        <p class="alt">Pistachio Stuffed</p>
+        <h3>Pistache</h3>
+        <p class="alt">Pistachio</p>
         <p class="desc">Garni de crème de pistache et parsemé de pistaches concassées.</p>
         <dl class="specs"><div><dt>Poids net</dt><dd>110 g</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
         <div class="chips"><span>Cuit, emballé</span><span>Pâte congelée</span><span class="nuts">⚠ Contient des noix</span></div>
@@ -129,34 +129,34 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
       </div>
     </article>
     <article class="item">
-      <div class="item__img" style="--tint:#f4dccb"><img src="img/cinnamon-sugar.jpg" alt=""></div>
+      <div class="item__img" style="--tint:#f4dccb"><img src="img/apple-snickerdoodle.jpg" alt=""></div>
       <div class="item__body">
-        <p class="meta">Article LDN-CIN-1 · Classiques</p>
-        <h3>Sucre à la cannelle</h3>
-        <p class="alt">Cinnamon Sugar</p>
-        <p class="desc">Épais et moelleux, roulé dans le sucre à la cannelle avant la cuisson.</p>
+        <p class="meta">Article LDN-ASD-1 · Classiques</p>
+        <h3>Snickerdoodle aux pommes</h3>
+        <p class="alt">Apple Snickerdoodle</p>
+        <p class="desc">Épais et moelleux, avec des morceaux de pomme, roulé dans le sucre à la cannelle avant la cuisson.</p>
         <dl class="specs"><div><dt>Poids net</dt><dd>110 g</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
         <div class="chips"><span>Cuit, emballé</span><span>Pâte congelée</span></div>
       </div>
     </article>
     <article class="item">
-      <div class="item__img" style="--tint:#f3ece0"><img src="img/white-chocolate-glazed.jpg" alt=""></div>
+      <div class="item__img" style="--tint:#f6f0cf"><img src="img/lemon-drop.jpg" alt=""></div>
       <div class="item__body">
-        <p class="meta">Article LDN-WCG-1 · Glacés et nappés</p>
-        <h3>Glacé au chocolat blanc</h3>
-        <p class="alt">White Chocolate Glazed</p>
-        <p class="desc">Biscuit moelleux à la vanille recouvert d’un glaçage lisse au chocolat blanc.</p>
+        <p class="meta">Article LDN-LDR-1 · Glacés et nappés</p>
+        <h3>Bouchée au citron</h3>
+        <p class="alt">Lemon Drop</p>
+        <p class="desc">Biscuit tendre et moelleux au citron, recouvert d’un glaçage lisse au citron.</p>
         <dl class="specs"><div><dt>Poids net</dt><dd>110 g</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
         <div class="chips"><span>Cuit, emballé</span><span>Pâte congelée</span></div>
       </div>
     </article>
     <article class="item">
-      <div class="item__img" style="--tint:#e3e4ef"><img src="img/blueberry-glazed.jpg" alt=""></div>
+      <div class="item__img" style="--tint:#e3e4ef"><img src="img/lemon-blueberry.jpg" alt=""></div>
       <div class="item__body">
-        <p class="meta">Article LDN-BLG-1 · Glacés et nappés</p>
-        <h3>Bleuets et glaçage</h3>
-        <p class="alt">Blueberry Glazed</p>
-        <p class="desc">Rempli de bleuets et nappé d’un glaçage sucré à la vanille.</p>
+        <p class="meta">Article LDN-LBL-1 · Glacés et nappés</p>
+        <h3>Citron et bleuets</h3>
+        <p class="alt">Lemon Blueberry</p>
+        <p class="desc">Pâte au citron remplie de bleuets, avec un filet de glaçage au citron.</p>
         <dl class="specs"><div><dt>Poids net</dt><dd>110 g</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
         <div class="chips"><span>Cuit, emballé</span><span>Pâte congelée</span></div>
       </div>
@@ -169,12 +169,12 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
   
   <div class="grid">
     <article class="item">
-      <div class="item__img" style="--tint:#f2e2cf"><img src="img/cinnamon-roll.jpg" alt=""></div>
+      <div class="item__img" style="--tint:#f4efd9"><img src="img/lemon-ricotta.jpg" alt=""></div>
       <div class="item__body">
-        <p class="meta">Article LDN-CRL-1 · Glacés et nappés</p>
-        <h3>Roulé à la cannelle</h3>
-        <p class="alt">Cinnamon Roll</p>
-        <p class="desc">Tourbillons de sucre à la cannelle et glaçage à la crème, comme une brioche à la cannelle en version biscuit.</p>
+        <p class="meta">Article LDN-LRC-1 · Glacés et nappés</p>
+        <h3>Ricotta et citron</h3>
+        <p class="alt">Lemon Ricotta</p>
+        <p class="desc">Biscuit moelleux à la ricotta, au zeste de citron et au glaçage au citron.</p>
         <dl class="specs"><div><dt>Poids net</dt><dd>110 g</dd></div><div><dt>Caisse</dt><dd>12 unités</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
         <div class="chips"><span>Cuit, emballé</span><span>Pâte congelée</span></div>
       </div>
@@ -199,28 +199,6 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
         <p class="desc">Biscuit moelleux aux amandes roulé dans le sucre glace et garni d’une amande entière.</p>
         <dl class="specs"><div><dt>Format</dt><dd>Petit</dd></div><div><dt>Vendu</dt><dd>À la douzaine</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
         <div class="chips"><span>Boîte de 12</span><span class="nuts">⚠ Contient des noix</span></div>
-      </div>
-    </article>
-    <article class="item">
-      <div class="item__img" style="--tint:#f4efd9"><img src="img/ricotta-lemon.jpg" alt=""></div>
-      <div class="item__body">
-        <p class="meta">Article LDN-RLM-12 · À la douzaine</p>
-        <h3>Ricotta et citron</h3>
-        <p class="alt">Ricotta Lemon</p>
-        <p class="desc">Biscuits moelleux à la ricotta, au zeste de citron et au glaçage au citron.</p>
-        <dl class="specs"><div><dt>Format</dt><dd>Petit</dd></div><div><dt>Vendu</dt><dd>À la douzaine</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
-        <div class="chips"><span>Boîte de 12</span></div>
-      </div>
-    </article>
-    <article class="item">
-      <div class="item__img" style="--tint:#f6f0cf"><img src="img/lemon-drop.jpg" alt=""></div>
-      <div class="item__body">
-        <p class="meta">Article LDN-LDR-12 · À la douzaine</p>
-        <h3>Bouchées au citron</h3>
-        <p class="alt">Lemon Drop</p>
-        <p class="desc">Petits biscuits tendres au citron, nappés d’un glaçage sucré au citron.</p>
-        <dl class="specs"><div><dt>Format</dt><dd>Petit</dd></div><div><dt>Vendu</dt><dd>À la douzaine</dd></div><div><dt>Conservation</dt><dd>21 jours</dd></div></dl>
-        <div class="chips"><span>Boîte de 12</span></div>
       </div>
     </article>
   </div>

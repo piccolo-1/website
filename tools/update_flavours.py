@@ -148,10 +148,11 @@ for loc in ('en.default.json', 'fr.json'):
 p = 'shopify-setup/products.csv'
 rows = list(csv.DictReader(open(p, encoding='utf-8'))); cols = list(rows[0].keys())
 by = {r['Handle']: r for r in rows if r['Title']}
-template = dict(by['chocolate-stuffed'])
+template = dict(next(iter(by.values())))
 flavour_rows = []
 for h, en, fr, de, dfr, badge, *_ in FLAVOURS:
     r = by.get(h) or dict(template, **{'Handle': h, 'Title': en})
+    r['Title'] = en
     r['Variant SKU'] = SKU[h]
     r['Tags'] = ''
     amount, unit = PRICE[h]

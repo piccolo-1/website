@@ -64,18 +64,16 @@ paste them into *English PDF link* and *French PDF link*. The download button ap
 | English | French |
 |---|---|
 | Salted Chocolate Chunk | Chocolat & fleur de sel |
-| Chocolate Stuffed | Fourré au chocolat |
-| Pistachio Stuffed | Fourré à la pistache |
+| Nutella | Nutella |
+| Pistachio | Pistache |
 | Oatmeal Chocolate Chunk | Avoine et chocolat |
 | Cookies & Cream | Biscuits et crème |
-| Cinnamon Sugar | Sucre à la cannelle |
-| White Chocolate Glazed | Glacé au chocolat blanc |
-| Blueberry Glazed | Bleuets et glaçage |
-| Cinnamon Roll | Roulé à la cannelle |
+| Apple Snickerdoodle | Snickerdoodle aux pommes |
+| Lemon Drop | Bouchée au citron |
+| Lemon Blueberry | Citron et bleuets |
+| Lemon Ricotta | Ricotta et citron |
 | Almond Amaretti | Amaretti aux amandes |
 | Salted Pistachio | Pistache et fleur de sel |
-| Ricotta Lemon | Ricotta et citron |
-| Lemon Drop | Bouchées au citron |
 | The Taster | La Découverte |
 | The Gift Box | La Boîte-cadeau |
 | The Full Collection | La Collection complète |
@@ -98,7 +96,7 @@ edit any sentence on the site. No code needed.
 ## Good to know
 
 - Build-your-own-box orders show the chosen flavours on the order, for example
-  `Salted Chocolate Chunk: 2`, `Pistachio Stuffed: 4`.
+  `Salted Chocolate Chunk: 2`, `Pistachio: 4`.
 - Wholesale buyers pick products in the catalog ("Add to inquiry") and send the pricing form. The
   products they picked arrive in the email as a *Products* line.
 - Wholesale and retail buyers send the enquiry form. Shopify's built-in wholesale price lists need

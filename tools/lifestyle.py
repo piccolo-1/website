@@ -7,10 +7,10 @@ GALLERY = [
     ('g-nutella-side', 'Nutella-stuffed cookie from the side', 'Biscuit fourré au Nutella vu de côté'),
     ('g-almond-sugar', 'Sliced almonds under icing sugar', 'Amandes effilées sous le sucre glace'),
     ('g-hand-nutella', 'A Nutella-stuffed cookie held up', 'Un biscuit fourré au Nutella tenu à la main'),
-    ('g-cinnamon-close', 'Cinnamon sugar crust, close up', 'Croûte au sucre à la cannelle, en gros plan'),
-    ('g-blueberry-side', 'Blueberry glazed cookie from the side', 'Biscuit aux bleuets glacé vu de côté'),
+    ('g-cinnamon-close', 'Apple snickerdoodle crust, close up', 'Croûte d’un snickerdoodle aux pommes, en gros plan'),
+    ('g-blueberry-side', 'Lemon blueberry cookie from the side', 'Biscuit citron et bleuets vu de côté'),
     ('g-sea-salt', 'Flaky sea salt on a brown-sugar cookie', 'Fleur de sel sur un biscuit à la cassonade'),
     ('g-oatmeal-side', 'Oatmeal chocolate chunk cookie from the side', 'Biscuit avoine et chocolat vu de côté'),
-    ('g-glazed-side', 'White glazed cookie from the side', 'Biscuit glacé blanc vu de côté'),
+    ('g-glazed-side', 'Lemon glazed cookie from the side', 'Biscuit glacé au citron vu de côté'),
     ('g-pistachio-stack', 'A stack of salted pistachio cookies in hand', 'Une pile de biscuits pistache et fleur de sel'),
 ]

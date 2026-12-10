@@ -51,7 +51,7 @@
           assign sku = product.selected_or_first_available_variant.sku
         -%}
         <article class="cat-item reveal" data-handle="{{ product.handle }}" data-cat="{{ cat }}">
-          <div class="cat-item__img" style="--tint: {% cycle '#f3e3cf', '#eddcd0', '#e5ead3', '#efe0cc', '#e8e4e2', '#f4dccb', '#f3ece0', '#e3e4ef', '#f2e2cf', '#f1ebe3', '#e9ead5', '#f4efd9', '#f6f0cf' %}">
+          <div class="cat-item__img" style="--tint: {% cycle '#f3e3cf', '#eddcd0', '#e5ead3', '#efe0cc', '#e8e4e2', '#f4dccb', '#f6f0cf', '#e3e4ef', '#f4efd9', '#f1ebe3', '#e9ead5' %}">
             {%- render 'theme-image', image: product.featured_image, fallback: fallback, width: 500, alt: product.title -%}
           </div>
           {%- render 'product-badge', product: product, class: 'cat-item__tag' -%}

@@ -74,12 +74,12 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
 .head h2 { font-size: 24pt; }
 .head .mark--word { width: .9in; color: var(--burgundy); }
 .note { font-size: 9pt; color: var(--muted); margin: -6pt 0 12pt; }
-.grid { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(4, 1fr); gap: 9pt; flex: 1; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(4, minmax(0, 1fr)); gap: 9pt; flex: 1; min-height: 0; margin-bottom: .15in; }
 .item { background: #fff; border-radius: 12pt; display: grid; grid-template-columns: 1.3in 1fr; overflow: hidden; }
 .item__img { background: var(--tint); display: grid; place-items: center; }
 .item__img img { width: 92%; }
-.item__body { padding: 8pt 11pt; display: flex; flex-direction: column; gap: 3pt; min-width: 0; }
-.meta { font-size: 6.5pt; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.item__body { padding: 7pt 11pt; display: flex; flex-direction: column; gap: 2pt; min-width: 0; }
+.meta { font-size: 6.2pt; letter-spacing: .1em; white-space: nowrap; text-transform: uppercase; color: var(--muted); font-weight: 600; }
 .item h3 { font-size: 13pt; line-height: 1.1; }
 .alt { font-size: 7.5pt; color: var(--muted); font-style: italic; margin-top: -2pt; }
 .desc { font-size: 7.4pt; line-height: 1.35; color: #5f3036; margin: 0; }
@@ -112,7 +112,7 @@ def build(lang):
     cat = {k: (en if lang == 'en' else fr) for k, en, fr in CATEGORIES}
     pages = []
     cover_cookies = ''.join(f'<img src="img/cover-{h}.jpg" alt="">' for h in
-                            ['pistachio-stuffed', 'cookies-and-cream', 'salted-chocolate-chunk', 'almond-amaretti', 'blueberry-glazed'])
+                            ['pistachio', 'cookies-and-cream', 'salted-chocolate-chunk', 'almond-amaretti', 'lemon-blueberry'])
     pages.append(f'''<section class="page cover">
   <span class="mark mark--full" role="img" aria-label="Les délices Nadia"></span>
   <div>

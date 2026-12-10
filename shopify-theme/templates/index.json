@@ -31,7 +31,7 @@
         "spec2": {
           "type": "spec",
           "settings": {
-            "product": "Chocolate Stuffed",
+            "product": "Nutella",
             "format": "Single, wrapped",
             "weight": "110 g",
             "units": "12",
@@ -42,7 +42,7 @@
         "spec3": {
           "type": "spec",
           "settings": {
-            "product": "Pistachio Stuffed",
+            "product": "Pistachio",
             "format": "Single, wrapped",
             "weight": "110 g",
             "units": "12",
@@ -75,7 +75,7 @@
         "spec6": {
           "type": "spec",
           "settings": {
-            "product": "Cinnamon Sugar",
+            "product": "Apple Snickerdoodle",
             "format": "Single, wrapped",
             "weight": "110 g",
             "units": "12",
@@ -86,7 +86,7 @@
         "spec7": {
           "type": "spec",
           "settings": {
-            "product": "White Chocolate Glazed",
+            "product": "Lemon Drop",
             "format": "Single, wrapped",
             "weight": "110 g",
             "units": "12",
@@ -97,7 +97,7 @@
         "spec8": {
           "type": "spec",
           "settings": {
-            "product": "Blueberry Glazed",
+            "product": "Lemon Blueberry",
             "format": "Single, wrapped",
             "weight": "110 g",
             "units": "12",
@@ -108,7 +108,7 @@
         "spec9": {
           "type": "spec",
           "settings": {
-            "product": "Cinnamon Roll",
+            "product": "Lemon Ricotta",
             "format": "Single, wrapped",
             "weight": "110 g",
             "units": "12",
@@ -141,28 +141,6 @@
         "spec12": {
           "type": "spec",
           "settings": {
-            "product": "Ricotta Lemon",
-            "format": "Box of 12, small",
-            "weight": "—",
-            "units": "—",
-            "shelf": "21 days",
-            "storage": "Ambient"
-          }
-        },
-        "spec13": {
-          "type": "spec",
-          "settings": {
-            "product": "Lemon Drop",
-            "format": "Box of 12, small",
-            "weight": "—",
-            "units": "—",
-            "shelf": "21 days",
-            "storage": "Ambient"
-          }
-        },
-        "spec14": {
-          "type": "spec",
-          "settings": {
             "product": "Assorted 4-pack",
             "format": "Gift box",
             "weight": "440 g",
@@ -171,7 +149,7 @@
             "storage": "Ambient"
           }
         },
-        "spec15": {
+        "spec13": {
           "type": "spec",
           "settings": {
             "product": "Display tray",
@@ -196,9 +174,7 @@
         "spec10",
         "spec11",
         "spec12",
-        "spec13",
-        "spec14",
-        "spec15"
+        "spec13"
       ]
     },
     "trusted": {
@@ -266,14 +242,14 @@
           "type": "photo",
           "settings": {
             "fallback": "life-g-cinnamon-close.webp",
-            "alt": "Cinnamon sugar crust, close up"
+            "alt": "Apple snickerdoodle crust, close up"
           }
         },
         "photo9": {
           "type": "photo",
           "settings": {
             "fallback": "life-g-blueberry-side.webp",
-            "alt": "Blueberry glazed cookie from the side"
+            "alt": "Lemon blueberry cookie from the side"
           }
         },
         "photo10": {
@@ -294,7 +270,7 @@
           "type": "photo",
           "settings": {
             "fallback": "life-g-glazed-side.webp",
-            "alt": "White glazed cookie from the side"
+            "alt": "Lemon glazed cookie from the side"
           }
         },
         "photo13": {
