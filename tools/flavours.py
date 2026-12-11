@@ -5,6 +5,10 @@ FLAVOURS = [
      'Thin and wide with crisp, caramelised edges, pools of dark chocolate and flaky sea salt.',
      'Mince et large, aux bords croustillants et caramélisés, avec des flaques de chocolat noir et de la fleur de sel.',
      'Best seller', '#b9773a', '#f3e3cf'),
+    ('salted-pistachio', 'Salted Pistachio', 'Pistache et fleur de sel',
+     'Thin and chewy brown-sugar cookie with pistachio pieces and flaky sea salt.',
+     'Biscuit mince et moelleux à la cassonade, avec des éclats de pistache et de la fleur de sel.',
+     '', '#5f7a36', '#e9ead5'),
     ('nutella', 'Nutella', 'Nutella',
      'Thick and soft, with a molten Nutella centre and a milk chocolate drizzle.',
      'Épais et moelleux, au cœur fondant de Nutella, avec un filet de chocolat au lait.',
@@ -44,10 +48,6 @@ FLAVOURS += [
      'Chewy almond cookie rolled in icing sugar and topped with a whole almond.',
      'Biscuit moelleux aux amandes roulé dans le sucre glace et garni d’une amande entière.',
      '', '#8f6a4a', '#f1ebe3'),
-    ('salted-pistachio', 'Salted Pistachio', 'Pistache et fleur de sel',
-     'Thin and chewy brown-sugar cookie with pistachio pieces and flaky sea salt.',
-     'Biscuit mince et moelleux à la cassonade, avec des éclats de pistache et de la fleur de sel.',
-     '', '#5f7a36', '#e9ead5'),
 ]
 NUTS = {'pistachio', 'almond-amaretti', 'salted-pistachio', 'nutella'}
 

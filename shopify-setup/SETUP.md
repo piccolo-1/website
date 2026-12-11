@@ -64,6 +64,7 @@ paste them into *English PDF link* and *French PDF link*. The download button ap
 | English | French |
 |---|---|
 | Salted Chocolate Chunk | Chocolat & fleur de sel |
+| Salted Pistachio | Pistache et fleur de sel |
 | Nutella | Nutella |
 | Pistachio | Pistache |
 | Oatmeal Chocolate Chunk | Avoine et chocolat |
@@ -73,7 +74,6 @@ paste them into *English PDF link* and *French PDF link*. The download button ap
 | Lemon Blueberry | Citron et bleuets |
 | Lemon Ricotta | Ricotta et citron |
 | Almond Amaretti | Amaretti aux amandes |
-| Salted Pistachio | Pistache et fleur de sel |
 | The Taster | La Découverte |
 | The Gift Box | La Boîte-cadeau |
 | The Full Collection | La Collection complète |

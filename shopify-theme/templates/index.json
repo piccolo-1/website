@@ -27,7 +27,7 @@
         "spec2": {
           "type": "spec",
           "settings": {
-            "product": "Nutella",
+            "product": "Salted Pistachio",
             "format": "Single, wrapped",
             "weight": "4.5 oz (128 g)",
             "storage": "Ambient"
@@ -36,7 +36,7 @@
         "spec3": {
           "type": "spec",
           "settings": {
-            "product": "Pistachio",
+            "product": "Nutella",
             "format": "Single, wrapped",
             "weight": "4.5 oz (128 g)",
             "storage": "Ambient"
@@ -45,7 +45,7 @@
         "spec4": {
           "type": "spec",
           "settings": {
-            "product": "Oatmeal Chocolate Chunk",
+            "product": "Pistachio",
             "format": "Single, wrapped",
             "weight": "4.5 oz (128 g)",
             "storage": "Ambient"
@@ -54,7 +54,7 @@
         "spec5": {
           "type": "spec",
           "settings": {
-            "product": "Cookies & Cream",
+            "product": "Oatmeal Chocolate Chunk",
             "format": "Single, wrapped",
             "weight": "4.5 oz (128 g)",
             "storage": "Ambient"
@@ -63,7 +63,7 @@
         "spec6": {
           "type": "spec",
           "settings": {
-            "product": "Apple Snickerdoodle",
+            "product": "Cookies & Cream",
             "format": "Single, wrapped",
             "weight": "4.5 oz (128 g)",
             "storage": "Ambient"
@@ -72,7 +72,7 @@
         "spec7": {
           "type": "spec",
           "settings": {
-            "product": "Lemon Blueberry",
+            "product": "Apple Snickerdoodle",
             "format": "Single, wrapped",
             "weight": "4.5 oz (128 g)",
             "storage": "Ambient"
@@ -81,7 +81,7 @@
         "spec8": {
           "type": "spec",
           "settings": {
-            "product": "Salted Pistachio",
+            "product": "Lemon Blueberry",
             "format": "Single, wrapped",
             "weight": "4.5 oz (128 g)",
             "storage": "Ambient"
