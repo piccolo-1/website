@@ -17,14 +17,10 @@ T = {
    title='Wholesale catalog', tagline='Handmade cookies · Made in Montréal', products='The range',
    products_note='Regular cookies come baked and individually wrapped, or as frozen dough to bake on site. Small cookies come by the dozen.',
    size='Size', small='Small', sold_by='Sold by', dozen='The dozen', box12='Box of 12',
-   code='Item', net='Net wt', case='Case', shelf='Shelf life', units='12 units', days='21 days',
+   code='Item', net='Net wt',
    baked='Baked, wrapped', frozen='Frozen dough', nuts='Contains tree nuts',
    order_title='Formats & ordering', pricing='Pricing on request',
    pricing_text='Tell us your business type, locations and volumes, and we’ll send case pricing and a free sample box within one working day.',
-   formats=[('Baked & individually wrapped', '4.5 oz (128 g) · 12 per case · 21 days at room temperature. Bilingual EN/FR labels.'),
-            ('Frozen dough', 'Pre-portioned dough balls. Bake from frozen in 12 minutes. Keeps 6 months frozen.'),
-            ('Shelf-ready display tray', '12 wrapped singles in a tray that goes straight from case to counter.'),
-            ('Assorted 4-pack gift box', '18 oz (510 g) · 6 per case.')],
    foodservice='Cafés & food service', foodservice_text='Cases of 24, 48 or 96+ cookies, any mix of flavours, weekly standing orders.',
    corporate='Corporate & events', corporate_text='Branded gift boxes, logo cookies and white label for larger accounts.',
    contact='Contact', allergens='All products contain wheat, milk and egg and are made in a facility that handles tree nuts.',
@@ -33,14 +29,10 @@ T = {
    title='Catalogue de gros', tagline='Biscuits faits à la main · Fait à Montréal', products='La gamme',
    products_note='Les biscuits réguliers sont offerts cuits et emballés individuellement, ou en pâte congelée à cuire sur place. Les petits biscuits sont vendus à la douzaine.',
    size='Format', small='Petit', sold_by='Vendu à la', dozen='Douzaine', box12='Boîte de 12',
-   code='Article', net='Poids net', case='Caisse', shelf='Conservation', units='12 unités', days='21 jours',
+   code='Article', net='Poids net',
    baked='Cuit, emballé', frozen='Pâte congelée', nuts='Contient des noix',
    order_title='Formats et commandes', pricing='Prix sur demande',
    pricing_text='Indiquez-nous votre type d’entreprise, vos emplacements et vos volumes : nous vous enverrons nos prix à la caisse et une boîte d’échantillons gratuite en un jour ouvrable.',
-   formats=[('Cuits et emballés individuellement', '4,5 oz (128 g) · 12 par caisse · 21 jours à température ambiante. Étiquettes bilingues FR/EN.'),
-            ('Pâte congelée', 'Boules de pâte portionnées. Cuisson directement du congélateur en 12 minutes. Se conserve 6 mois congelée.'),
-            ('Présentoir prêt pour la tablette', '12 biscuits emballés dans un présentoir qui passe directement de la caisse au comptoir.'),
-            ('Boîte-cadeau assortie de 4', '18 oz (510 g) · 6 par caisse.')],
    foodservice='Cafés et restauration', foodservice_text='Caisses de 24, 48 ou 96+ biscuits, toutes les saveurs au choix, commandes hebdomadaires récurrentes.',
    corporate='Entreprises et événements', corporate_text='Boîtes-cadeaux personnalisées, biscuits à votre logo et marque blanche pour les grands comptes.',
    contact='Contact', allergens='Tous nos produits contiennent du blé, du lait et des œufs et sont fabriqués dans un établissement qui manipule des noix.',
@@ -148,7 +140,7 @@ h4 { font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: 11.5p
 .banner { flex: 1; margin: 0 0 .15in; position: relative; border-radius: 12pt; overflow: hidden; min-height: 0; }
 .banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .banner figcaption { position: absolute; left: 16pt; bottom: 14pt; font-family: "Fraunces", Georgia, serif; font-style: italic; font-size: 22pt; color: #fff; text-shadow: 0 2px 12px rgba(0,0,0,.45); }
-.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); background: var(--burgundy); color: var(--cream); border-radius: 14pt; padding: 16pt 18pt; gap: 10pt; margin-bottom: 16pt; }
+.stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); background: var(--burgundy); color: var(--cream); border-radius: 14pt; padding: 16pt 18pt; gap: 10pt; margin-bottom: 16pt; }
 .stats strong { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: 26pt; display: block; line-height: 1; }
 .stats small { font-size: 12pt; margin-left: 2pt; color: #f0bcb4; }
 .stats span { font-size: 8pt; opacity: .85; display: block; margin-top: 4pt; }
@@ -197,7 +189,7 @@ def story_page(lang):
     pillars = [('01', 'Proper ingredients', 'Real butter, good chocolate in generous chunks, proper pistachio cream. No shortcuts.'),
                ('02', 'Rested 48 hours', 'Every batch of dough rests for two days. It deepens the toffee flavour and gives that crisp-edge, soft-centre bite.'),
                ('03', 'Baked to order', 'We bake against orders, not forecasts, so nothing sits on a shelf. What arrives with you was dough a day or two ago.')]
-    stats = [('120', '+', 'Stockists'), ('48', 'hr', 'From order to delivery'), ('12', '', 'Units per retail case'), ('21', 'days', 'Shelf life, wrapped')]
+    stats = [('120', '+', 'Stockists'), ('48', 'hr', 'From order to delivery')]
     found = ['Épiceries fines', 'Grocery stores', 'Independent cafés', 'Boutique hotels', 'Office pantries', 'Event caterers', 'Delis']
     unit = {'hr': 'h', 'days': 'jours', '+': '+', '': ''}
     photos = ''.join(f'<img src="{LIFE}{f}.jpg" alt="">' for f in ('hero-stack-trio', 'g-knife-cut', 'g-cookies-group'))
@@ -214,19 +206,18 @@ def story_page(lang):
 
 def wholesale_page(lang, t, n):
     claims = ['Made in Montréal', 'Individually wrapped', 'Bilingual EN/FR labels', 'Shelf-ready display trays', 'Fresh or frozen dough']
-    cols = ['Product', 'Format', 'Net wt', 'Units / case', 'Shelf life', 'Storage']
-    days = L('21 days', lang)
+    cols = ['Product', 'Format', 'Net wt', 'Storage']
     amb = 'Ambient' if lang == 'en' else 'Ambiante'
     rows = []
     for h, en, fr, *_ in FLAVOURS:
         name = en if lang == 'en' else fr
         if h in SMALL:
-            rows.append((name, L('Box of 12, small', lang), WEIGHT_SMALL[lang] + (' each' if lang == 'en' else ' chacun'), '—'))
+            rows.append((name, L('Box of 12, small', lang), WEIGHT_SMALL[lang] + (' each' if lang == 'en' else ' chacun')))
         else:
-            rows.append((name, L('Single, wrapped', lang), WEIGHT[lang], '12'))
-    rows.append((L('Assorted 4-pack', lang), L('Gift box', lang), WEIGHT_4PACK[lang], '6'))
-    rows.append((L('Display tray', lang), L('12 singles, shelf-ready', lang), WEIGHT_TRAY[lang], '1'))
-    body = ''.join(f'<tr><td>{e(a)}</td><td>{e(b)}</td><td>{e(c)}</td><td>{d}</td><td>{e(days)}</td><td>{e(amb)}</td></tr>' for a, b, c, d in rows)
+            rows.append((name, L('Single, wrapped', lang), WEIGHT[lang]))
+    rows.append((L('Assorted 4-pack', lang), L('Gift box', lang), WEIGHT_4PACK[lang]))
+    rows.append((L('Display tray', lang), L('12 singles, shelf-ready', lang), WEIGHT_TRAY[lang]))
+    body = ''.join(f'<tr><td>{e(a)}</td><td>{e(b)}</td><td>{e(c)}</td><td>{e(amb)}</td></tr>' for a, b, c in rows)
     why = [('Built for the shelf', 'Individually wrapped singles and display trays that go straight from case to counter.'),
            ('Québec-ready labels', 'Bilingual English and French packaging on every product.'),
            ('Sell-through support', 'Shelf talkers, product photos and in-store tasting days for new stockists.'),
@@ -322,10 +313,10 @@ def build(lang):
             name, desc = (en, de) if lang == 'en' else (fr, dfr)
             nuts = f'<span class="nuts">⚠ {e(t["nuts"])}</span>' if h in NUTS else ''
             if h in SMALL:
-                specs = f"<div><dt>{t['net']}</dt><dd>{WEIGHT_SMALL[lang]}</dd></div><div><dt>{t['sold_by']}</dt><dd>{e(t['dozen'])}</dd></div><div><dt>{t['shelf']}</dt><dd>{t['days']}</dd></div>"
+                specs = f"<div><dt>{t['net']}</dt><dd>{WEIGHT_SMALL[lang]}</dd></div><div><dt>{t['sold_by']}</dt><dd>{e(t['dozen'])}</dd></div>"
                 chips = f"<span>{e(t['box12'])}</span>"
             else:
-                specs = f"<div><dt>{t['net']}</dt><dd>{WEIGHT[lang]}</dd></div><div><dt>{t['case']}</dt><dd>{t['units']}</dd></div><div><dt>{t['shelf']}</dt><dd>{t['days']}</dd></div>"
+                specs = f"<div><dt>{t['net']}</dt><dd>{WEIGHT[lang]}</dd></div>"
                 chips = f"<span>{e(t['baked'])}</span><span>{e(t['frozen'])}</span>"
             cards += f'''
     <article class="item">

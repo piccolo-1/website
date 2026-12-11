@@ -67,14 +67,11 @@
               <dl class="cat-item__specs">
                 <div><dt>{{ 'catalog.net' | t }}</dt><dd>{{ section.settings.weight_small }}</dd></div>
                 <div><dt>{{ 'catalog.sold_by' | t }}</dt><dd>{{ 'catalog.dozen' | t }}</dd></div>
-                <div><dt>{{ 'catalog.shelf' | t }}</dt><dd>{{ 'catalog.days' | t | replace: '[n]', section.settings.shelf_days }}</dd></div>
               </dl>
               <ul class="cat-item__formats"><li>{{ 'catalog.box_of_12' | t }}</li></ul>
             {%- else -%}
               <dl class="cat-item__specs">
                 <div><dt>{{ 'catalog.net' | t }}</dt><dd>{{ section.settings.weight }}</dd></div>
-                <div><dt>{{ 'catalog.case' | t }}</dt><dd>{{ 'catalog.units' | t | replace: '[n]', section.settings.case_units }}</dd></div>
-                <div><dt>{{ 'catalog.shelf' | t }}</dt><dd>{{ 'catalog.days' | t | replace: '[n]', section.settings.shelf_days }}</dd></div>
               </dl>
               <ul class="cat-item__formats"><li>{{ 'catalog.baked' | t }}</li><li>{{ 'catalog.frozen' | t }}</li></ul>
             {%- endif -%}
@@ -97,8 +94,6 @@
     { "type": "header", "content": "Specs shown on the products" },
     { "type": "text", "id": "weight", "label": "Net weight", "default": "4.5 oz (128 g)" },
     { "type": "text", "id": "weight_small", "label": "Net weight, small cookies", "default": "0.5 oz (14 g)" },
-    { "type": "number", "id": "case_units", "label": "Units per case", "default": 12 },
-    { "type": "number", "id": "shelf_days", "label": "Shelf life in days", "default": 21 },
     { "type": "header", "content": "Catalog PDF" },
     { "type": "url", "id": "pdf_en", "label": "English PDF link", "info": "Upload the catalog PDF in Content → Files, copy its link and paste it here. The download button appears once a link is set." },
     { "type": "url", "id": "pdf_fr", "label": "French PDF link" }

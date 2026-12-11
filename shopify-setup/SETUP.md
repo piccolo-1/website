@@ -45,7 +45,7 @@ build-your-own box; the homepage links to it.
 **Online Store → Themes → Add theme → Upload zip file → `les-delices-nadia-theme.zip`**.
 Click **Customize** to check it, then **Publish** when you're happy.
 
-In **Customize** you can change photos, the catalog specs (weight, case size, shelf life), the spec
+In **Customize** you can change photos, the catalog specs (net weight), the spec
 table rows, the numbers, your phone and address,
 and the footer links (Instagram, TikTok, LinkedIn, policies).
 

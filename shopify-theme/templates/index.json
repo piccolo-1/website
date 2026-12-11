@@ -12,9 +12,7 @@
       "type": "wholesale",
       "settings": {
         "stat1": 120,
-        "stat2": 48,
-        "stat3": 12,
-        "stat4": 21
+        "stat2": 48
       },
       "blocks": {
         "spec1": {
@@ -23,8 +21,6 @@
             "product": "Salted Chocolate Chunk",
             "format": "Single, wrapped",
             "weight": "4.5 oz (128 g)",
-            "units": "12",
-            "shelf": "21 days",
             "storage": "Ambient"
           }
         },
@@ -34,8 +30,6 @@
             "product": "Nutella",
             "format": "Single, wrapped",
             "weight": "4.5 oz (128 g)",
-            "units": "12",
-            "shelf": "21 days",
             "storage": "Ambient"
           }
         },
@@ -45,8 +39,6 @@
             "product": "Pistachio",
             "format": "Single, wrapped",
             "weight": "4.5 oz (128 g)",
-            "units": "12",
-            "shelf": "21 days",
             "storage": "Ambient"
           }
         },
@@ -56,8 +48,6 @@
             "product": "Oatmeal Chocolate Chunk",
             "format": "Single, wrapped",
             "weight": "4.5 oz (128 g)",
-            "units": "12",
-            "shelf": "21 days",
             "storage": "Ambient"
           }
         },
@@ -67,8 +57,6 @@
             "product": "Cookies & Cream",
             "format": "Single, wrapped",
             "weight": "4.5 oz (128 g)",
-            "units": "12",
-            "shelf": "21 days",
             "storage": "Ambient"
           }
         },
@@ -78,8 +66,6 @@
             "product": "Apple Snickerdoodle",
             "format": "Single, wrapped",
             "weight": "4.5 oz (128 g)",
-            "units": "12",
-            "shelf": "21 days",
             "storage": "Ambient"
           }
         },
@@ -89,8 +75,6 @@
             "product": "Lemon Blueberry",
             "format": "Single, wrapped",
             "weight": "4.5 oz (128 g)",
-            "units": "12",
-            "shelf": "21 days",
             "storage": "Ambient"
           }
         },
@@ -100,8 +84,6 @@
             "product": "Salted Pistachio",
             "format": "Single, wrapped",
             "weight": "4.5 oz (128 g)",
-            "units": "12",
-            "shelf": "21 days",
             "storage": "Ambient"
           }
         },
@@ -111,8 +93,6 @@
             "product": "Lemon Drop",
             "format": "Box of 12, small",
             "weight": "0.5 oz (14 g) each",
-            "units": "—",
-            "shelf": "21 days",
             "storage": "Ambient"
           }
         },
@@ -122,8 +102,6 @@
             "product": "Lemon Ricotta",
             "format": "Box of 12, small",
             "weight": "0.5 oz (14 g) each",
-            "units": "—",
-            "shelf": "21 days",
             "storage": "Ambient"
           }
         },
@@ -133,8 +111,6 @@
             "product": "Almond Amaretti",
             "format": "Box of 12, small",
             "weight": "0.5 oz (14 g) each",
-            "units": "—",
-            "shelf": "21 days",
             "storage": "Ambient"
           }
         },
@@ -144,8 +120,6 @@
             "product": "Assorted 4-pack",
             "format": "Gift box",
             "weight": "18 oz (510 g)",
-            "units": "6",
-            "shelf": "21 days",
             "storage": "Ambient"
           }
         },
@@ -155,8 +129,6 @@
             "product": "Display tray",
             "format": "12 singles, shelf-ready",
             "weight": "54 oz (1.54 kg)",
-            "units": "1",
-            "shelf": "21 days",
             "storage": "Ambient"
           }
         }

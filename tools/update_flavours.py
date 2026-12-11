@@ -45,13 +45,10 @@ for h, en, fr, de, dfr, badge, band, tint in FLAVOURS:
     nuts = '\n            <p class="cat-item__allergen">Contains tree nuts</p>' if h in NUTS else ''
     if h in SMALL:
         specs = ('\n              <div><dt>Net wt</dt><dd>' + WEIGHT_SMALL['en'] + '</dd></div>'
-                 '\n              <div><dt>Sold by</dt><dd>The dozen</dd></div>'
-                 '\n              <div><dt>Shelf life</dt><dd>21 days</dd></div>')
+                 '\n              <div><dt>Sold by</dt><dd>The dozen</dd></div>')
         formats = '<li>Box of 12</li>'
     else:
-        specs = ('\n              <div><dt>Net wt</dt><dd>' + WEIGHT['en'] + '</dd></div>'
-                 '\n              <div><dt>Case</dt><dd>12 units</dd></div>'
-                 '\n              <div><dt>Shelf life</dt><dd>21 days</dd></div>')
+        specs = ('\n              <div><dt>Net wt</dt><dd>' + WEIGHT['en'] + '</dd></div>')
         formats = '<li>Baked, wrapped</li><li>Frozen dough</li>'
     items += f'''
         <article class="cat-item reveal" data-handle="{h}" data-cat="{CATEGORY[h]}">
@@ -81,9 +78,9 @@ for h, en, fr, de, dfr, badge, band, tint in REGULAR:
               <figcaption>{esc(en)}</figcaption>
             </figure>'''
 s = sub1(r'(<div class="packs">).*?(\n          </div>\n\n          <div class="retail-grid">)', packs, s)
-rows = ''.join(f'\n                    <tr><td>{esc(en)}</td><td>Single, wrapped</td><td>{WEIGHT["en"]}</td><td>12</td><td>21 days</td><td>Ambient</td></tr>'
+rows = ''.join(f'\n                    <tr><td>{esc(en)}</td><td>Single, wrapped</td><td>{WEIGHT["en"]}</td><td>Ambient</td></tr>'
                for _, en, *_ in REGULAR)
-rows += ''.join(f'\n                    <tr><td>{esc(en)}</td><td>Box of 12, small</td><td>{WEIGHT_SMALL["en"]} each</td><td>—</td><td>21 days</td><td>Ambient</td></tr>'
+rows += ''.join(f'\n                    <tr><td>{esc(en)}</td><td>Box of 12, small</td><td>{WEIGHT_SMALL["en"]} each</td><td>Ambient</td></tr>'
                 for h, en, *_ in FLAVOURS if h in SMALL)
 s = sub1(r'(<tbody>)(?:\s*<tr><td>(?!Assorted).*?</tr>)+()', rows, s)
 s = fix_notes(s)
@@ -131,10 +128,12 @@ open(p, 'w', encoding='utf-8').write(s)
 p = T + 'templates/index.json'; d = json.load(open(p, encoding='utf-8'))
 w = d['sections']['wholesale']
 extra = [w['blocks'][k] for k in w['block_order'] if w['blocks'][k]['settings']['product'] in ('Assorted 4-pack', 'Display tray')]
-blocks = [{"type": "spec", "settings": {"product": en, "format": "Single, wrapped", "weight": WEIGHT['en'], "units": "12",
-                                        "shelf": "21 days", "storage": "Ambient"}} for _, en, *_ in REGULAR]
-blocks += [{"type": "spec", "settings": {"product": en, "format": "Box of 12, small", "weight": WEIGHT_SMALL['en'] + " each", "units": "—",
-                                         "shelf": "21 days", "storage": "Ambient"}} for h, en, *_ in FLAVOURS if h in SMALL]
+blocks = [{"type": "spec", "settings": {"product": en, "format": "Single, wrapped", "weight": WEIGHT['en'],
+                                        "storage": "Ambient"}} for _, en, *_ in REGULAR]
+blocks += [{"type": "spec", "settings": {"product": en, "format": "Box of 12, small", "weight": WEIGHT_SMALL['en'] + " each",
+                                         "storage": "Ambient"}} for h, en, *_ in FLAVOURS if h in SMALL]
+for b in extra:
+    b['settings'].pop('units', None); b['settings'].pop('shelf', None)
 blocks += extra
 w['blocks'] = {f'spec{i}': b for i, b in enumerate(blocks, 1)}
 w['block_order'] = list(w['blocks'])

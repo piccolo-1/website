@@ -47,14 +47,14 @@
               <thead>
                 <tr>
                   <th>{{ 'wholesale.th_product' | t }}</th><th>{{ 'wholesale.th_format' | t }}</th><th>{{ 'wholesale.th_weight' | t }}</th>
-                  <th>{{ 'wholesale.th_units' | t }}</th><th>{{ 'wholesale.th_shelf' | t }}</th><th>{{ 'wholesale.th_storage' | t }}</th>
+                  <th>{{ 'wholesale.th_storage' | t }}</th>
                 </tr>
               </thead>
               <tbody>
                 {%- for block in section.blocks -%}
                   <tr {{ block.shopify_attributes }}>
                     <td>{{ block.settings.product }}</td><td>{{ block.settings.format }}</td><td>{{ block.settings.weight }}</td>
-                    <td>{{ block.settings.units }}</td><td>{{ block.settings.shelf }}</td><td>{{ block.settings.storage }}</td>
+                    <td>{{ block.settings.storage }}</td>
                   </tr>
                 {%- endfor -%}
               </tbody>
@@ -116,8 +116,6 @@
   <div class="stats">
     <div class="stat reveal"><span class="stat__num" data-count="{{ section.settings.stat1 }}">0</span><span class="stat__plus">+</span><p>{{ 'wholesale.stat1' | t }}</p></div>
     <div class="stat reveal"><span class="stat__num" data-count="{{ section.settings.stat2 }}">0</span><span class="stat__plus">{{ 'wholesale.stat2_unit' | t }}</span><p>{{ 'wholesale.stat2' | t }}</p></div>
-    <div class="stat reveal"><span class="stat__num" data-count="{{ section.settings.stat3 }}">0</span><p>{{ 'wholesale.stat3' | t }}</p></div>
-    <div class="stat reveal"><span class="stat__num" data-count="{{ section.settings.stat4 }}">0</span><span class="stat__plus">{{ 'wholesale.stat4_unit' | t }}</span><p>{{ 'wholesale.stat4' | t }}</p></div>
   </div>
 
   <div class="steps">
@@ -138,9 +136,7 @@
     { "type": "collection", "id": "flavours", "label": "Flavours for the packaging mockups", "info": "Defaults to the collection with the handle “flavours”." },
     { "type": "header", "content": "Numbers" },
     { "type": "number", "id": "stat1", "label": "Stockists", "default": 120 },
-    { "type": "number", "id": "stat2", "label": "Hours from order to delivery", "default": 48 },
-    { "type": "number", "id": "stat3", "label": "Units per retail case", "default": 12 },
-    { "type": "number", "id": "stat4", "label": "Shelf life in days", "default": 21 }
+    { "type": "number", "id": "stat2", "label": "Hours from order to delivery", "default": 48 }
   ],
   "blocks": [
     {
@@ -150,8 +146,6 @@
         { "type": "text", "id": "product", "label": "Product" },
         { "type": "text", "id": "format", "label": "Format" },
         { "type": "text", "id": "weight", "label": "Net weight" },
-        { "type": "text", "id": "units", "label": "Units per case" },
-        { "type": "text", "id": "shelf", "label": "Shelf life" },
         { "type": "text", "id": "storage", "label": "Storage" }
       ]
     }
