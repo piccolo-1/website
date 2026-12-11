@@ -4,16 +4,20 @@ Everything happens in your Shopify admin. Do the steps in this order.
 
 ## 1. Import the products
 
-**Products → Import → Add file → `products.csv`**, then **Import products**.
+**Products → Import → Add file → `products.csv`**. Tick **Overwrite products with matching handles**, then **Import products**.
+
+If you imported an older version before, delete these old products afterwards (the import doesn't remove them):
+Chocolate Stuffed, Pistachio Stuffed, Cinnamon Sugar, White Chocolate Glazed, Blueberry Glazed, Cinnamon Roll, Ricotta Lemon.
 
 This creates 11 flavours,
 three ready-made boxes and the **Build your own box** product with sizes 4, 6 and 12.
-Prices and weights are placeholders, so change them on each product afterwards.
+Cookie prices and weights are set. The box prices ($16 / $24 / $42, and $16 / $24 / $44 for build-your-own) are placeholders: change them on each box.
 
 Tags control the site:
 - `flavour` puts a product in the wholesale catalog, the box builder and the packaging mockups.
   Flavour products never show a price on the site: buyers request pricing.
-- `cat-classic`, `cat-stuffed`, `cat-glazed`, `cat-specialty` set the catalog filter group.
+- `cat-classic`, `cat-stuffed`, `cat-glazed`, `cat-small` set the catalog filter group.
+- `size-small` marks the cookies sold by the dozen.
 - `contains-nuts` adds the tree-nut warning in the catalog.
 - `box` puts it in the ready-made boxes on the Shop page (these do show prices).
 - `badge-best-seller`, `badge-fan-favourite`, `badge-most-gifted`, `badge-new` add a badge.
@@ -33,6 +37,7 @@ Until a product has a photo, the theme shows the matching bundled photo, so the 
 | Boxes | Product tag is equal to `box` |
 
 Keep the titles exactly as shown, so their web addresses are `flavours` and `boxes`.
+In **Flavours**, set **Sort** to **Manually** and drag the cookies into the order you want (Salted Chocolate Chunk, Salted Pistachio, Nutella, …).
 
 ## 4. Create the Shop page (retail orders)
 
@@ -92,6 +97,13 @@ edit any sentence on the site. No code needed.
   applies to your baked goods.
 - **Settings → Shipping and delivery:** set delivery rates and turn on local pickup if you offer it.
 - **Settings → Store details:** the trade enquiry form and newsletter sign-ups are sent to your store's email.
+
+## 10. Launch
+
+1. **Settings → Plan:** pick a paid plan. A store can't go live on the free trial.
+2. **Settings → Domains:** connect your domain (for example lesdelicesnadia.com) or buy one there, and set it as primary.
+3. Place a test order: **Settings → Payments → Shopify Payments → Test mode**, buy a box, then turn test mode off.
+4. **Online Store → Preferences → Password protection:** untick **Restrict access with a password** and save. The site is now live.
 
 ## Good to know
 
