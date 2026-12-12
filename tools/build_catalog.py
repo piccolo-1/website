@@ -9,7 +9,7 @@ import html, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from flavours import FLAVOURS, NUTS, CATEGORIES, CATEGORY, SKU, SMALL, WEIGHT, WEIGHT_SMALL, WEIGHT_4PACK, WEIGHT_TRAY
 
-CONTACT = {'email': 'hello@lesdelicesnadia.com', 'phone': '+1 (514) 000-0000', 'web': 'lesdelicesnadia.com'}
+CONTACT = {'email': 'lesdelicesnadia@gmail.com', 'phone': '514-998-8933', 'web': 'lesdelicesnadia.com'}
 YEAR = '2026'
 
 T = {

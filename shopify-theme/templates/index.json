@@ -276,8 +276,9 @@
     "contact": {
       "type": "contact",
       "settings": {
-        "phone": "",
-        "address": ""
+        "phone": "514-998-8933",
+        "address": "",
+        "email": "lesdelicesnadia@gmail.com"
       }
     },
     "catalog": {
