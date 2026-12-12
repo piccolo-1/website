@@ -7,7 +7,7 @@
       {%- assign email = section.settings.email | default: shop.email -%}
       <li><span>{{ 'contact.email' | t }}</span><a href="mailto:{{ email }}">{{ email }}</a></li>
       {%- if section.settings.phone != blank -%}
-        <li><span>{{ 'contact.phone' | t }}</span><a href="tel:{{ section.settings.phone | remove: ' ' }}">{{ section.settings.phone }}</a></li>
+        <li><span>{{ 'contact.phone' | t }}</span><a href="tel:{{ section.settings.phone | remove: ' ' }}">{{ section.settings.phone }}</a>{%- if section.settings.phone2 != blank -%}<br><a href="tel:{{ section.settings.phone2 | remove: ' ' }}">{{ section.settings.phone2 }}</a>{%- endif -%}</li>
       {%- endif -%}
       {%- if section.settings.address != blank -%}
         <li><span>{{ 'contact.bakery' | t }}</span>{{ section.settings.address }}</li>
@@ -51,6 +51,7 @@
   "settings": [
     { "type": "text", "id": "email", "label": "Email shown on the page", "info": "Leave empty to use your store's email. Form submissions always go to the store's sender email." },
     { "type": "text", "id": "phone", "label": "Phone" },
+    { "type": "text", "id": "phone2", "label": "Second phone" },
     { "type": "text", "id": "address", "label": "Bakery address" }
   ],
   "presets": [{ "name": "Trade enquiry form" }]

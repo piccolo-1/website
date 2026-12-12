@@ -9,7 +9,7 @@ import html, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from flavours import FLAVOURS, NUTS, CATEGORIES, CATEGORY, SKU, SMALL, REFRIGERATE, STORAGE, STORAGE_COLD, KEEP_COLD, STORAGE_NOTE, WEIGHT, WEIGHT_SMALL, WEIGHT_4PACK, WEIGHT_TRAY
 
-CONTACT = {'email': 'lesdelicesnadia@gmail.com', 'phone': '514-998-8933', 'web': 'lesdelicesnadia.com'}
+CONTACT = {'email': 'lesdelicesnadia@gmail.com', 'phone': '514-998-8933', 'phone2': '514-222-2524', 'web': 'lesdelicesnadia.com'}
 YEAR = '2026'
 
 T = {
@@ -257,7 +257,7 @@ def ordering_page(lang, t, n):
   <ol class="steps">{''.join(f'<li><span>{i}</span><h4>{e(L(a, lang))}</h4><p>{e(L(b, lang))}</p></li>' for i, (a, b) in enumerate(steps, 1))}</ol>
   <div class="pricing">
     <div><h3><em>{e(t['pricing'])}</em></h3><p>{e(t['pricing_text'])}</p></div>
-    <dl><dt>{t['contact']}</dt><dd>{CONTACT['email']}</dd><dd>{CONTACT['phone']}</dd><dd>{CONTACT['web']}</dd></dl>
+    <dl><dt>{t['contact']}</dt><dd>{CONTACT['email']}</dd><dd>{CONTACT['phone']} · {CONTACT['phone2']}</dd><dd>{CONTACT['web']}</dd></dl>
   </div>
   <span class="pageno">{t['page']} {n}</span>
 </section>'''
@@ -302,7 +302,7 @@ def build(lang):
     <p class="cover__line">{e(L('Cookies worth putting on the counter.', lang))}</p>
     <div class="cookies">{cover_cookies}</div>
   </div>
-  <footer><span>{CONTACT['web']}</span><span>{CONTACT['email']}</span><span>{CONTACT['phone']}</span></footer>
+  <footer><span>{CONTACT['web']}</span><span>{CONTACT['email']}</span><span>{CONTACT['phone']} · {CONTACT['phone2']}</span></footer>
 </section>''')
     pages.append(story_page(lang))
     per_page = 8
