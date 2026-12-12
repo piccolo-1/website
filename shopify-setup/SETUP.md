@@ -19,7 +19,7 @@ Tags control the site:
 - `cat-classic`, `cat-stuffed`, `cat-glazed`, `cat-small` set the catalog filter group.
 - `size-small` marks the cookies sold by the dozen.
 - `contains-nuts` adds the tree-nut warning in the catalog.
-- `keep-refrigerated` adds a "Keep refrigerated" line in the catalog (Apple Snickerdoodle).
+- `keep-refrigerated` adds a "Keep refrigerated" line in the catalog (Apple Snickerdoodle, Lemon Ricotta).
 - `box` puts it in the ready-made boxes on the Shop page (these do show prices).
 - `badge-best-seller`, `badge-fan-favourite`, `badge-most-gifted`, `badge-new` add a badge.
 
