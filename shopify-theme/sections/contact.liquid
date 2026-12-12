@@ -7,7 +7,7 @@
       {%- assign email = section.settings.email | default: shop.email -%}
       <li><span>{{ 'contact.email' | t }}</span><a href="mailto:{{ email }}">{{ email }}</a></li>
       {%- if section.settings.phone != blank -%}
-        <li><span>{{ 'contact.phone' | t }}</span><a href="tel:{{ section.settings.phone | remove: ' ' }}">{{ section.settings.phone }}</a>{%- if section.settings.phone2 != blank -%}<br><a href="tel:{{ section.settings.phone2 | remove: ' ' }}">{{ section.settings.phone2 }}</a>{%- endif -%}</li>
+        <li><span>{{ 'contact.phone' | t }}</span><div class="contact__phones"><p>{%- if section.settings.phone_name != blank -%}<b>{{ section.settings.phone_name }}</b>{%- endif -%}<a href="tel:{{ section.settings.phone | remove: ' ' | remove: '-' }}">{{ section.settings.phone }}</a></p>{%- if section.settings.phone2 != blank -%}<p>{%- if section.settings.phone2_name != blank -%}<b>{{ section.settings.phone2_name }}</b>{%- endif -%}<a href="tel:{{ section.settings.phone2 | remove: ' ' | remove: '-' }}">{{ section.settings.phone2 }}</a></p>{%- endif -%}</div></li>
       {%- endif -%}
       {%- if section.settings.address != blank -%}
         <li><span>{{ 'contact.bakery' | t }}</span>{{ section.settings.address }}</li>
@@ -50,7 +50,9 @@
   "name": "Trade enquiry form",
   "settings": [
     { "type": "text", "id": "email", "label": "Email shown on the page", "info": "Leave empty to use your store's email. Form submissions always go to the store's sender email." },
+    { "type": "text", "id": "phone_name", "label": "Phone: name" },
     { "type": "text", "id": "phone", "label": "Phone" },
+    { "type": "text", "id": "phone2_name", "label": "Second phone: name" },
     { "type": "text", "id": "phone2", "label": "Second phone" },
     { "type": "text", "id": "address", "label": "Bakery address" }
   ],

@@ -311,8 +311,12 @@ body::after {
 .contact__copy > p:not(.eyebrow) { font-size: 1.1rem; color: var(--cocoa-2); max-width: 44ch; }
 .contact__details { list-style: none; padding: 0; margin: 1rem 0 0; border-top: 1px solid var(--line); }
 .contact__details li { display: flex; gap: 1rem; padding: 18px 0; border-bottom: 1px solid var(--line); }
-.contact__details span { width: 80px; flex: none; color: var(--muted); font-size: .85rem; text-transform: uppercase; letter-spacing: .12em; padding-top: 2px; }
+.contact__details li > span { width: 100px; flex: none; color: var(--muted); font-size: .85rem; text-transform: uppercase; letter-spacing: .12em; padding-top: 2px; }
 .contact__details a:hover { color: var(--caramel); }
+.contact__phones { display: grid; gap: 6px; }
+.contact__phones p { margin: 0; display: flex; gap: 12px; align-items: baseline; }
+.contact__phones b { font-weight: 600; min-width: 52px; }
+.contact__phones a { white-space: nowrap; }
 
 .form { background: #fff; border-radius: var(--radius); padding: clamp(24px, 4vw, 48px); display: grid; gap: 18px; align-content: start; }
 .form__toggle { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
