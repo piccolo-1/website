@@ -161,7 +161,8 @@
     "step3_title": "Set up your account",
     "step3_text": "Simple case pricing, standing orders, 30-day terms.",
     "step4_title": "Watch them sell",
-    "step4_text": "Shelf talkers, photos and tasting days included."
+    "step4_text": "Shelf talkers, photos and tasting days included.",
+    "storage_note": "Cookies keep 2–3 days at room temperature. For longer storage, keep them in the fridge or freezer. Apple Snickerdoodle must be kept refrigerated."
   },
   "trusted": {
     "eyebrow": "Found in",
@@ -307,7 +308,8 @@
     "small": "Small",
     "sold_by": "Sold by",
     "dozen": "The dozen",
-    "box_of_12": "Box of 12"
+    "box_of_12": "Box of 12",
+    "keep_cold": "Keep refrigerated"
   },
   "retail": {
     "eyebrow": "Ordering for home?",

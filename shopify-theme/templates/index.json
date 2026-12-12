@@ -21,7 +21,7 @@
             "product": "Salted Chocolate Chunk",
             "format": "Single, wrapped",
             "weight": "4.5 oz (128 g)",
-            "storage": "Ambient"
+            "storage": "Room temp 2–3 days"
           }
         },
         "spec2": {
@@ -30,7 +30,7 @@
             "product": "Salted Pistachio",
             "format": "Single, wrapped",
             "weight": "4.5 oz (128 g)",
-            "storage": "Ambient"
+            "storage": "Room temp 2–3 days"
           }
         },
         "spec3": {
@@ -39,7 +39,7 @@
             "product": "Nutella",
             "format": "Single, wrapped",
             "weight": "4.5 oz (128 g)",
-            "storage": "Ambient"
+            "storage": "Room temp 2–3 days"
           }
         },
         "spec4": {
@@ -48,7 +48,7 @@
             "product": "Pistachio",
             "format": "Single, wrapped",
             "weight": "4.5 oz (128 g)",
-            "storage": "Ambient"
+            "storage": "Room temp 2–3 days"
           }
         },
         "spec5": {
@@ -57,7 +57,7 @@
             "product": "Oatmeal Chocolate Chunk",
             "format": "Single, wrapped",
             "weight": "4.5 oz (128 g)",
-            "storage": "Ambient"
+            "storage": "Room temp 2–3 days"
           }
         },
         "spec6": {
@@ -66,7 +66,7 @@
             "product": "Cookies & Cream",
             "format": "Single, wrapped",
             "weight": "4.5 oz (128 g)",
-            "storage": "Ambient"
+            "storage": "Room temp 2–3 days"
           }
         },
         "spec7": {
@@ -75,7 +75,7 @@
             "product": "Apple Snickerdoodle",
             "format": "Single, wrapped",
             "weight": "4.5 oz (128 g)",
-            "storage": "Ambient"
+            "storage": "Refrigerate"
           }
         },
         "spec8": {
@@ -84,7 +84,7 @@
             "product": "Lemon Blueberry",
             "format": "Single, wrapped",
             "weight": "4.5 oz (128 g)",
-            "storage": "Ambient"
+            "storage": "Room temp 2–3 days"
           }
         },
         "spec9": {
@@ -93,7 +93,7 @@
             "product": "Lemon Drop",
             "format": "Box of 12, small",
             "weight": "0.5 oz (14 g) each",
-            "storage": "Ambient"
+            "storage": "Room temp 2–3 days"
           }
         },
         "spec10": {
@@ -102,7 +102,7 @@
             "product": "Lemon Ricotta",
             "format": "Box of 12, small",
             "weight": "0.5 oz (14 g) each",
-            "storage": "Ambient"
+            "storage": "Room temp 2–3 days"
           }
         },
         "spec11": {
@@ -111,7 +111,7 @@
             "product": "Almond Amaretti",
             "format": "Box of 12, small",
             "weight": "0.5 oz (14 g) each",
-            "storage": "Ambient"
+            "storage": "Room temp 2–3 days"
           }
         },
         "spec12": {
@@ -120,7 +120,7 @@
             "product": "Assorted 4-pack",
             "format": "Gift box",
             "weight": "18 oz (510 g)",
-            "storage": "Ambient"
+            "storage": "Room temp 2–3 days"
           }
         },
         "spec13": {
@@ -129,7 +129,7 @@
             "product": "Display tray",
             "format": "12 singles, shelf-ready",
             "weight": "54 oz (1.54 kg)",
-            "storage": "Ambient"
+            "storage": "Room temp 2–3 days"
           }
         }
       },

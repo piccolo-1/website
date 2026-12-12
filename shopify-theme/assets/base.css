@@ -739,6 +739,8 @@ html[lang^="fr"] .hero__title { font-size: clamp(2.8rem, 6.4vw, 6.2rem); }
 .cat-item__formats li { font-size: .72rem; font-weight: 600; padding: .4em .75em; border-radius: 999px; background: var(--cream-2); color: var(--cocoa-2); }
 .cat-item__allergen { font-size: .78rem; font-weight: 600; color: var(--caramel); }
 .cat-item__allergen::before { content: "⚠ "; }
+.cat-item__cold { font-size: .78rem; font-weight: 600; color: #3f6f8f; }
+.cat-item__cold::before { content: "❄ "; }
 .cat-item__add { margin-top: auto; border: 1.5px solid var(--cocoa); background: transparent; color: var(--cocoa); font: 600 .88rem var(--sans); padding: .8em 1em; border-radius: 999px; cursor: pointer; transition: background .3s var(--ease), color .3s var(--ease); }
 .cat-item__add:hover { background: var(--cocoa); color: var(--cream); }
 .cat-item__add:focus-visible { outline: 2px solid var(--caramel); outline-offset: 2px; }

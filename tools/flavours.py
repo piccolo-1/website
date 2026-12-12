@@ -95,3 +95,11 @@ WEIGHT_SMALL = {'en': '0.5 oz (14 g)', 'fr': '0,5 oz (14 g)'}     # small cookie
 WEIGHT_4PACK = {'en': '18 oz (510 g)', 'fr': '18 oz (510 g)'}
 GRAMS, GRAMS_DOZEN = 128, 170
 WEIGHT_TRAY = {'en': '54 oz (1.54 kg)', 'fr': '54 oz (1,54 kg)'}   # 12 regular cookies
+
+# Storage: 2-3 days at room temperature, fridge or freezer for longer. Some cookies must be refrigerated.
+REFRIGERATE = {'apple-snickerdoodle'}
+STORAGE = {'en': 'Room temp 2–3 days', 'fr': '2–3 jours, temp. ambiante'}
+STORAGE_COLD = {'en': 'Refrigerate', 'fr': 'Réfrigérer'}
+KEEP_COLD = {'en': 'Keep refrigerated', 'fr': 'Garder au réfrigérateur'}
+STORAGE_NOTE = {'en': 'Cookies keep 2–3 days at room temperature. For longer storage, keep them in the fridge or freezer. Apple Snickerdoodle must be kept refrigerated.',
+                'fr': 'Les biscuits se conservent 2 à 3 jours à température ambiante. Pour une conservation prolongée, gardez-les au réfrigérateur ou au congélateur. Le Snickerdoodle aux pommes doit être gardé au réfrigérateur.'}

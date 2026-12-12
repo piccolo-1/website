@@ -76,6 +76,7 @@
               <ul class="cat-item__formats"><li>{{ 'catalog.baked' | t }}</li><li>{{ 'catalog.frozen' | t }}</li></ul>
             {%- endif -%}
             {%- if product.tags contains 'contains-nuts' -%}<p class="cat-item__allergen">{{ 'catalog.nuts' | t }}</p>{%- endif -%}
+            {%- if product.tags contains 'keep-refrigerated' -%}<p class="cat-item__cold">{{ 'catalog.keep_cold' | t }}</p>{%- endif -%}
             <button type="button" class="cat-item__add" aria-pressed="false"><span class="cat-item__off">{{ 'catalog.add' | t }}</span><span class="cat-item__on">{{ 'catalog.added' | t }}</span></button>
           </div>
         </article>

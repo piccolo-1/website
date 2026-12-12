@@ -7,7 +7,7 @@ Contact details come from CONTACT below: update them along with the website.
 """
 import html, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from flavours import FLAVOURS, NUTS, CATEGORIES, CATEGORY, SKU, SMALL, WEIGHT, WEIGHT_SMALL, WEIGHT_4PACK, WEIGHT_TRAY
+from flavours import FLAVOURS, NUTS, CATEGORIES, CATEGORY, SKU, SMALL, REFRIGERATE, STORAGE, STORAGE_COLD, KEEP_COLD, STORAGE_NOTE, WEIGHT, WEIGHT_SMALL, WEIGHT_4PACK, WEIGHT_TRAY
 
 CONTACT = {'email': 'lesdelicesnadia@gmail.com', 'phone': '514-998-8933', 'web': 'lesdelicesnadia.com'}
 YEAR = '2026'
@@ -108,6 +108,7 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; margin: 
 .chips { display: flex; flex-wrap: wrap; gap: 3pt; margin-top: auto; }
 .chips span { font-size: 6.5pt; font-weight: 600; padding: 2pt 6pt; border-radius: 99pt; background: var(--cream-2); color: #5f3036; }
 .chips .nuts { background: transparent; color: var(--rose); padding-left: 0; }
+.chips .cold { color: #3f6f8f; }
 .pageno { position: absolute; bottom: .3in; right: .6in; font-size: 7.5pt; color: var(--muted); }
 
 .order h2 { font-size: 24pt; margin-bottom: 14pt; }
@@ -207,17 +208,17 @@ def story_page(lang):
 def wholesale_page(lang, t, n):
     claims = ['Made in Montréal', 'Individually wrapped', 'Bilingual EN/FR labels', 'Shelf-ready display trays', 'Fresh or frozen dough']
     cols = ['Product', 'Format', 'Net wt', 'Storage']
-    amb = 'Ambient' if lang == 'en' else 'Ambiante'
     rows = []
     for h, en, fr, *_ in FLAVOURS:
         name = en if lang == 'en' else fr
+        cold = (STORAGE_COLD if h in REFRIGERATE else STORAGE)[lang]
         if h in SMALL:
-            rows.append((name, L('Box of 12, small', lang), WEIGHT_SMALL[lang] + (' each' if lang == 'en' else ' chacun')))
+            rows.append((name, L('Box of 12, small', lang), WEIGHT_SMALL[lang] + (' each' if lang == 'en' else ' chacun'), cold))
         else:
-            rows.append((name, L('Single, wrapped', lang), WEIGHT[lang]))
-    rows.append((L('Assorted 4-pack', lang), L('Gift box', lang), WEIGHT_4PACK[lang]))
-    rows.append((L('Display tray', lang), L('12 singles, shelf-ready', lang), WEIGHT_TRAY[lang]))
-    body = ''.join(f'<tr><td>{e(a)}</td><td>{e(b)}</td><td>{e(c)}</td><td>{e(amb)}</td></tr>' for a, b, c in rows)
+            rows.append((name, L('Single, wrapped', lang), WEIGHT[lang], cold))
+    rows.append((L('Assorted 4-pack', lang), L('Gift box', lang), WEIGHT_4PACK[lang], STORAGE[lang]))
+    rows.append((L('Display tray', lang), L('12 singles, shelf-ready', lang), WEIGHT_TRAY[lang], STORAGE[lang]))
+    body = ''.join(f'<tr><td>{e(a)}</td><td>{e(b)}</td><td>{e(c)}</td><td>{e(d)}</td></tr>' for a, b, c, d in rows)
     why = [('Built for the shelf', 'Individually wrapped singles and display trays that go straight from case to counter.'),
            ('Québec-ready labels', 'Bilingual English and French packaging on every product.'),
            ('Sell-through support', 'Shelf talkers, product photos and in-store tasting days for new stockists.'),
@@ -229,7 +230,7 @@ def wholesale_page(lang, t, n):
   <ul class="claims">{''.join(f'<li>{e(L(c, lang))}</li>' for c in claims)}</ul>
   <p class="eyebrow">{e(L('Product specs', lang))}</p>
   <table class="spec"><thead><tr>{''.join(f'<th>{e(L(c, lang))}</th>' for c in cols)}</tr></thead><tbody>{body}</tbody></table>
-  <p class="small">{e(L('UPC codes, nutrition facts and full ingredient lists are on our sell sheet. Contains wheat, milk and egg; pistachio, almond and hazelnut flavours contain tree nuts.', lang))}</p>
+  <p class="small">{e(L('UPC codes, nutrition facts and full ingredient lists are on our sell sheet. Contains wheat, milk and egg; pistachio, almond and hazelnut flavours contain tree nuts.', lang))} {e(STORAGE_NOTE[lang])}</p>
   <div class="why">{''.join(f'<div><h4>{e(L(a, lang))}</h4><p>{e(L(b, lang))}</p></div>' for a, b in why)}</div>
   <span class="pageno">{t['page']} {n}</span>
 </section>'''
@@ -312,6 +313,7 @@ def build(lang):
         for h, en, fr, de, dfr, badge, band, tint in chunk:
             name, desc = (en, de) if lang == 'en' else (fr, dfr)
             nuts = f'<span class="nuts">⚠ {e(t["nuts"])}</span>' if h in NUTS else ''
+            nuts += f'<span class="nuts cold">❄ {e(KEEP_COLD[lang])}</span>' if h in REFRIGERATE else ''
             if h in SMALL:
                 specs = f"<div><dt>{t['net']}</dt><dd>{WEIGHT_SMALL[lang]}</dd></div><div><dt>{t['sold_by']}</dt><dd>{e(t['dozen'])}</dd></div>"
                 chips = f"<span>{e(t['box12'])}</span>"

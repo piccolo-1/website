@@ -161,7 +161,8 @@
     "step3_title": "Ouvrez votre compte",
     "step3_text": "Prix simples à la caisse, commandes récurrentes, paiement à 30 jours.",
     "step4_title": "Regardez-les partir",
-    "step4_text": "Affichettes, photos et journées de dégustation incluses."
+    "step4_text": "Affichettes, photos et journées de dégustation incluses.",
+    "storage_note": "Les biscuits se conservent 2 à 3 jours à température ambiante. Pour une conservation prolongée, gardez-les au réfrigérateur ou au congélateur. Le Snickerdoodle aux pommes doit être gardé au réfrigérateur."
   },
   "trusted": {
     "eyebrow": "On nous trouve dans",
@@ -307,7 +308,8 @@
     "small": "Petit",
     "sold_by": "Vendu",
     "dozen": "À la douzaine",
-    "box_of_12": "Boîte de 12"
+    "box_of_12": "Boîte de 12",
+    "keep_cold": "Garder au réfrigérateur"
   },
   "retail": {
     "eyebrow": "Pour la maison?",

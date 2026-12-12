@@ -356,6 +356,11 @@ const FR = {
   'Lemon Drop cookie': 'Biscuit « Bouchées au citron »',
   'Small, cake-like ricotta cookies with lemon zest and a lemon glaze.': 'Petits biscuits moelleux à la ricotta, au zeste de citron et au glaçage au citron.',
 
+  'Room temp 2–3 days': '2–3 jours, temp. ambiante',
+  'Refrigerate': 'Réfrigérer',
+  'Keep refrigerated': 'Garder au réfrigérateur',
+  'Cookies keep 2–3 days at room temperature. For longer storage, keep them in the fridge or freezer. Apple Snickerdoodle must be kept refrigerated.': 'Les biscuits se conservent 2 à 3 jours à température ambiante. Pour une conservation prolongée, gardez-les au réfrigérateur ou au congélateur. Le Snickerdoodle aux pommes doit être gardé au réfrigérateur.',
+
   // Messages shown by script.js
   'Added ✓': 'Ajouté ✓',
   'Box full! Ready to add.': 'Boîte pleine! Prête à ajouter.',
